@@ -1,0 +1,64 @@
+{
+  "content": [
+    {
+      "id": "a21861e3",
+      "elType": "container",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "_element_id": "elementor-import-check"
+      },
+      "elements": [
+        {
+          "id": "8c268f52",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Elementor import check",
+            "header_size": "h2"
+          },
+          "elements": [],
+          "isInner": false
+        },
+        {
+          "id": "6d5f833a",
+          "elType": "widget",
+          "widgetType": "image",
+          "settings": {
+            "image": {
+              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-laptop-orange.png",
+              "alt": "Orange laptop icon",
+              "source": "url",
+              "id": "",
+              "size": ""
+            },
+            "image_size": "full"
+          },
+          "elements": [],
+          "isInner": false
+        },
+        {
+          "id": "4881f691",
+          "elType": "widget",
+          "widgetType": "button",
+          "settings": {
+            "text": "Back to heading",
+            "link": {
+              "url": "#elementor-import-check",
+              "is_external": "",
+              "nofollow": "",
+              "custom_attributes": ""
+            }
+          },
+          "elements": [],
+          "isInner": false
+        }
+      ],
+      "isInner": false
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Unifi Elementor Import Test",
+  "type": "container"
+}

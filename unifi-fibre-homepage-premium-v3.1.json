@@ -1,0 +1,3221 @@
+{
+  "content": [
+    {
+      "id": "2f719349",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "html_tag": "div",
+        "css_classes": "uf-home-v3"
+      },
+      "elements": [
+        {
+          "id": "6b389a77",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-hero"
+          },
+          "elements": [
+            {
+              "id": "7591b3c5",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-hero-layout"
+              },
+              "elements": [
+                {
+                  "id": "e29bd356",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-hero-copy"
+                  },
+                  "elements": [
+                    {
+                      "id": "2fb8846c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Unifi Fibre Home Internet</p>",
+                        "_css_classes": "uf-eyebrow"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e01df083",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Fast, Stable &amp; Affordable <span class=\"uf-accent\">Fibre for Your Family</span>",
+                        "header_size": "h1"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3578dbd6",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Enjoy smooth streaming, online learning, gaming and working from home with reliable Unifi Fibre.</p>",
+                        "_css_classes": "uf-lede"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "7f35d27c",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-actions"
+                      },
+                      "elements": [
+                        {
+                          "id": "85946423",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Explore Fibre Plans",
+                            "link": {
+                              "url": "#home-fibre-plans",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "6eb26734",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Check Coverage",
+                            "link": {
+                              "url": "https://unifi-fibre.co/check-coverage/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-outline"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "dc1bec3f",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-hero-benefits"
+                      },
+                      "elements": [
+                        {
+                          "id": "320456a5",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "cfe9b33d",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "2c7e8445",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>High-Speed<br>Fibre Internet</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "c03dbd05",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "90b90d11",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-tv-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "10874ea4",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Great for<br>Family Use</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "7b0f2792",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "1e6d90a1",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-home-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "f8814963",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Reliable<br>&amp; Stable</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "a3847ad4",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "isInner": false,
+                  "settings": {
+                    "html": "<picture><source media=\"(max-width: 767px)\" srcset=\"https://unifi-fibre.co/wp-content/uploads/2026/12/hero-family-mobile.webp\" width=\"540\" height=\"360\"><img src=\"https://unifi-fibre.co/wp-content/uploads/2026/12/hero-family-desktop.webp\" width=\"539\" height=\"358\" alt=\"A family sits together on the sofa using a tablet\" loading=\"eager\" fetchpriority=\"high\"></picture>",
+                    "_css_classes": "uf-photo-wrap"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "26b2fe3b",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-coverage-bar"
+          },
+          "elements": [
+            {
+              "id": "02912929",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-coverage-panel"
+              },
+              "elements": [
+                {
+                  "id": "09e691e5",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "isInner": false,
+                  "settings": {
+                    "image": {
+                      "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-location-blue.png",
+                      "alt": "",
+                      "source": "url",
+                      "id": "",
+                      "size": ""
+                    },
+                    "image_size": "full",
+                    "_css_classes": "uf-icon"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6ee585f6",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-coverage-copy"
+                  },
+                  "elements": [
+                    {
+                      "id": "e7e5c6cb",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Is Unifi Fibre Available at Your Address?",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "bd6d730d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Check fibre coverage in your area.</p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "bcc048a2",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Check Coverage",
+                    "link": {
+                      "url": "https://unifi-fibre.co/check-coverage/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_css_classes": "uf-btn"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c3161fda",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-home-packages",
+            "_element_id": "home-fibre-plans"
+          },
+          "elements": [
+            {
+              "id": "67b0d910",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow"
+              },
+              "elements": [
+                {
+                  "id": "a2787ab3",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head"
+                  },
+                  "elements": [
+                    {
+                      "id": "ecfa1e93",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Our packages</p>",
+                        "_css_classes": "uf-eyebrow"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e1c0e4bd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Unifi Fibre Packages for <span class=\"uf-accent\">Every Home</span>",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d41ca9dc",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Find the right internet speed for your home and explore our latest available promotions.</p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2fc3bc35",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<p>Confirm your selected promotion during the application process.</p>",
+                    "_css_classes": "uf-plans-note"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "072225ce",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-plans"
+                  },
+                  "elements": [
+                    {
+                      "id": "b79494c0",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-100"
+                      },
+                      "elements": [
+                        {
+                          "id": "3593c56c",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro"
+                          },
+                          "elements": [
+                            {
+                              "id": "853bde24",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">Free 6 months</span></p>",
+                                "_css_classes": "uf-offer-badge"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "3001c511",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "100Mbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "532337f1",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>For smaller households, apartments and everyday browsing.</p>",
+                                "_css_classes": "uf-lede"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "2172dc80",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Download</dt><dd>100Mbps</dd></div><div><dt>Upload</dt><dd>50Mbps</dd></div><div><dt>Router</dt><dd>Wi-Fi 6 Router</dd></div><div><dt>Contract</dt><dd><span data-uf-field=\"contract\" class=\"\">27 months</span></dd></div></dl>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "001fc914",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM89</strong><small data-uf-field=\"unit\" class=\"\">/mth</small></p><p><span data-uf-field=\"description\" class=\"\">Includes 6 months free, subject to promotion terms.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "b0d858f1",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "1c5f5b77",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-300 uf-plan-featured"
+                      },
+                      "elements": [
+                        {
+                          "id": "0a8df9fc",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro"
+                          },
+                          "elements": [
+                            {
+                              "id": "656b828d",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Great value</p>",
+                                "_css_classes": "uf-plan-label"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "14d28e0f",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">RM59/mth + free AI Indoor Camera</span></p>",
+                                "_css_classes": "uf-offer-badge"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "f4847292",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "300Mbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "dcc7afce",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>For families, home offices and everyday entertainment.</p>",
+                                "_css_classes": "uf-lede"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "e67d536f",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Download</dt><dd>300Mbps</dd></div><div><dt>Upload</dt><dd>50Mbps</dd></div><div><dt>Router</dt><dd>Wi-Fi 6 Router</dd></div><div><dt>Contract</dt><dd><span data-uf-field=\"contract\" class=\"\">27 months</span></dd></div></dl>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "efb0437c",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM59</strong><small data-uf-field=\"unit\" class=\"\">/mth</small></p><p><span data-uf-field=\"description\" class=\"\">First 10 months, then RM129/mth.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\">1 × AI Indoor Camera included free</span></p>",
+                            "_css_classes": "uf-offer-info"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "54d7a987",
+                          "elType": "widget",
+                          "widgetType": "html",
+                          "isInner": false,
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">Turn on JavaScript to compare the offers for this plan.</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "ce3ff5c4",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "369f84a5",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-500 uf-plan-featured"
+                      },
+                      "elements": [
+                        {
+                          "id": "fded709c",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro"
+                          },
+                          "elements": [
+                            {
+                              "id": "40cf7495",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Higher speed</p>",
+                                "_css_classes": "uf-plan-label"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "fa5cdf66",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">RM79/mth + free AI Indoor Camera</span></p>",
+                                "_css_classes": "uf-offer-badge"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "6ee77cad",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "500Mbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "238f610c",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>For streaming, gaming and multiple connected devices.</p>",
+                                "_css_classes": "uf-lede"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "7c6d18c4",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Download</dt><dd>500Mbps</dd></div><div><dt>Upload</dt><dd>100Mbps</dd></div><div><dt>Router</dt><dd>Wi-Fi 6 Router</dd></div><div><dt>Contract</dt><dd><span data-uf-field=\"contract\" class=\"\">27 months</span></dd></div></dl>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "6b0a6d7d",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM79</strong><small data-uf-field=\"unit\" class=\"\">/mth</small></p><p><span data-uf-field=\"description\" class=\"\">First 10 months, then RM149/mth.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\">1 × AI Indoor Camera included free</span></p>",
+                            "_css_classes": "uf-offer-info"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "dae37c3f",
+                          "elType": "widget",
+                          "widgetType": "html",
+                          "isInner": false,
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">Turn on JavaScript to compare the offers for this plan.</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "923260fd",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "6f2aeabe",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-1000"
+                      },
+                      "elements": [
+                        {
+                          "id": "41f2dca8",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro"
+                          },
+                          "elements": [
+                            {
+                              "id": "0fb6c8c9",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">Free 6 months</span></p>",
+                                "_css_classes": "uf-offer-badge"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "eb005532",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "1Gbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "ff7786c9",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>For larger households with demanding connected lifestyles.</p>",
+                                "_css_classes": "uf-lede"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "23a99ec8",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Download</dt><dd>1Gbps</dd></div><div><dt>Upload</dt><dd>500Mbps</dd></div><div><dt>Router</dt><dd>Wi-Fi 7 Router</dd></div><div><dt>Contract</dt><dd><span data-uf-field=\"contract\" class=\"\">30 months</span></dd></div></dl>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d27b3ff6",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM249</strong><small data-uf-field=\"unit\" class=\"\">/mth</small></p><p><span data-uf-field=\"description\" class=\"\">Includes 6 months free, subject to promotion terms.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "105ded00",
+                          "elType": "widget",
+                          "widgetType": "html",
+                          "isInner": false,
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">Turn on JavaScript to compare the offers for this plan.</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "3b05801f",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "cec88f81",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-2000"
+                      },
+                      "elements": [
+                        {
+                          "id": "41636582",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro"
+                          },
+                          "elements": [
+                            {
+                              "id": "140b16b3",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">Home fibre</span></p>",
+                                "_css_classes": "uf-offer-badge"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "7497ba43",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "2Gbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "62058210",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>For demanding households with several high-bandwidth devices.</p>",
+                                "_css_classes": "uf-lede"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "0650a368",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Download</dt><dd>2Gbps</dd></div><div><dt>Upload</dt><dd>1Gbps</dd></div><div><dt>Router</dt><dd>Wi-Fi 7 Router</dd></div><div><dt>Contract</dt><dd><span data-uf-field=\"contract\" class=\"\">24 months</span></dd></div></dl>"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "3c9538ba",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM319</strong><small data-uf-field=\"unit\" class=\"\">/mth</small></p><p><span data-uf-field=\"description\" class=\"\">Monthly plan fee.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "ac313141",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "391b6a4c",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-benefits-bar"
+          },
+          "elements": [
+            {
+              "id": "23e79ea9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-four"
+              },
+              "elements": [
+                {
+                  "id": "cc0e9475",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit"
+                  },
+                  "elements": [
+                    {
+                      "id": "b6a7a8ce",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-truck-blue.png",
+                          "alt": "",
+                          "source": "url",
+                          "id": "",
+                          "size": ""
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "61a605aa",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>FREE Installation</strong><span>Standard installation</span></p>",
+                        "_css_classes": "uf-benefit-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c84370d4",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit"
+                  },
+                  "elements": [
+                    {
+                      "id": "4fb5c176",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-router-blue.png",
+                          "alt": "",
+                          "source": "url",
+                          "id": "",
+                          "size": ""
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "86544baf",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Wi-Fi Router</strong><span>Included with plan</span></p>",
+                        "_css_classes": "uf-benefit-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "74cd492b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit"
+                  },
+                  "elements": [
+                    {
+                      "id": "b9e3d12c",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-infinity-blue.png",
+                          "alt": "",
+                          "source": "url",
+                          "id": "",
+                          "size": ""
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3d01f32c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Unlimited Internet</strong><span>No data quota</span></p>",
+                        "_css_classes": "uf-benefit-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "260012e8",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit"
+                  },
+                  "elements": [
+                    {
+                      "id": "92deb52e",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-headset-blue.png",
+                          "alt": "",
+                          "source": "url",
+                          "id": "",
+                          "size": ""
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "39127648",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><strong>Local Support</strong><span>Friendly assistance</span></p>",
+                        "_css_classes": "uf-benefit-text"
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ef46f1f5",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-netflix-packages"
+          },
+          "elements": [
+            {
+              "id": "cb9c119f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow"
+              },
+              "elements": [
+                {
+                  "id": "2dbde43f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-netflix-head"
+                  },
+                  "elements": [
+                    {
+                      "id": "ac4bbe17",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Fibre + Netflix</p>",
+                        "_css_classes": "uf-eyebrow"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0e10728e",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Unifi Fibre with Netflix",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "2bb83172",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Get unlimited ad-free movies, TV shows and mobile games with a fibre and Netflix bundle.</p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "bd2a7a9f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-netflix-list"
+                  },
+                  "elements": [
+                    {
+                      "id": "b0f1700c",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row"
+                      },
+                      "elements": [
+                        {
+                          "id": "3db37d39",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack"
+                          },
+                          "elements": [
+                            {
+                              "id": "a6e80ae6",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "100Mbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "15bf889c",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>50Mbps upload</p>",
+                                "_css_classes": "uf-netflix-tier"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "ef9561f8",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><strong>Netflix Basic</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d835dab6",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Download and watch on 1 supported device at a time in HD.</p>",
+                            "_css_classes": "uf-netflix-detail"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "ab07b9aa",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><del>RRP RM128.90/mth</del></p><p class=\"uf-price\"><strong>RM118.90</strong><small>/mth</small></p>",
+                            "_css_classes": "uf-netflix-price"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "c16bb16b",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "bdff3213",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row"
+                      },
+                      "elements": [
+                        {
+                          "id": "c0ce2c74",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack"
+                          },
+                          "elements": [
+                            {
+                              "id": "7d160b4f",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "300Mbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "e5284b10",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>50Mbps upload</p>",
+                                "_css_classes": "uf-netflix-tier"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "3f8599f7",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><strong>Netflix Basic</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "67a5f625",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Download and watch on 1 supported device at a time in HD.</p>",
+                            "_css_classes": "uf-netflix-detail"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "48f2a401",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><del>RRP RM168.90/mth</del></p><p class=\"uf-price\"><strong>RM132</strong><small>/mth</small></p>",
+                            "_css_classes": "uf-netflix-price"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "2a2fad99",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "fc432226",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row"
+                      },
+                      "elements": [
+                        {
+                          "id": "42531829",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack"
+                          },
+                          "elements": [
+                            {
+                              "id": "1e35d099",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "500Mbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "8539519f",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>100Mbps upload</p>",
+                                "_css_classes": "uf-netflix-tier"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "451d1e2f",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d4687852",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Download and watch on 2 supported devices at a time in Full HD.</p>",
+                            "_css_classes": "uf-netflix-detail"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "c3154f49",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><del>RRP RM208.90/mth</del></p><p class=\"uf-price\"><strong>RM203.90</strong><small>/mth</small></p>",
+                            "_css_classes": "uf-netflix-price"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "a4f0d07f",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "aa41234d",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row"
+                      },
+                      "elements": [
+                        {
+                          "id": "6a62e578",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack"
+                          },
+                          "elements": [
+                            {
+                              "id": "c04808fb",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "1Gbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "fb4477fa",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>500Mbps upload</p>",
+                                "_css_classes": "uf-netflix-tier"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "030eb2b6",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "09e4125e",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Download and watch on 2 supported devices at a time in Full HD.</p>",
+                            "_css_classes": "uf-netflix-detail"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "00fada3b",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><del>RRP RM338.90/mth</del></p><p class=\"uf-price\"><strong>RM293.90</strong><small>/mth</small></p>",
+                            "_css_classes": "uf-netflix-price"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "eb39cd75",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "a2fdc920",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row"
+                      },
+                      "elements": [
+                        {
+                          "id": "4ef7db9a",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack"
+                          },
+                          "elements": [
+                            {
+                              "id": "f71cfff0",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "2Gbps",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "4681c94a",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>1Gbps upload</p>",
+                                "_css_classes": "uf-netflix-tier"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "aa256daa",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d410b9ed",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Download and watch on 2 supported devices at a time in Full HD.</p>",
+                            "_css_classes": "uf-netflix-detail"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "778b4ced",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><del>RRP RM368.90/mth</del></p><p class=\"uf-price\"><strong>RM363.90</strong><small>/mth</small></p>",
+                            "_css_classes": "uf-netflix-price"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "f054cb46",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e8bb8d24",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-lifestyle"
+          },
+          "elements": [
+            {
+              "id": "479636d7",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow"
+              },
+              "elements": [
+                {
+                  "id": "cb1fe7da",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head"
+                  },
+                  "elements": [
+                    {
+                      "id": "ded569c9",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Powering Every Moment <span class=\"uf-accent\">at Home</span>",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "cffdc3e8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Enjoy reliable fibre internet for everything you love.</p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2ccfac8b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-four"
+                  },
+                  "elements": [
+                    {
+                      "id": "f8900b3d",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "db092dbf",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt"
+                          },
+                          "elements": [
+                            {
+                              "id": "d83f0c94",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/entertainment-streaming.webp",
+                                  "alt": "A family watches a streaming service on television",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-entertainment-streaming"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "01edebe2",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"A family watches a streaming service on television\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "7bf4db00",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy"
+                          },
+                          "elements": [
+                            {
+                              "id": "b2a6c9e0",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-tv-orange.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "d2089fbf",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "Entertainment &amp; Streaming",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "e920190d",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Enjoy your favourite movies and shows.</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "5e95b440",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "4152ba1d",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt"
+                          },
+                          "elements": [
+                            {
+                              "id": "d0b6b3e0",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/online-gaming.webp",
+                                  "alt": "A gamer wearing a headset plays on a desktop computer",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-online-gaming"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "27762f35",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"A gamer wearing a headset plays on a desktop computer\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "2c9525e2",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy"
+                          },
+                          "elements": [
+                            {
+                              "id": "81b33fc2",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-gaming-orange.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "3937ff0e",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "Online Gaming",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "d9e5e1f1",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Stay connected during your favourite games.</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "dc424cbc",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "aebcd4f1",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt"
+                          },
+                          "elements": [
+                            {
+                              "id": "70ee2fb5",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/work-study.webp",
+                                  "alt": "A woman works on her laptop from home",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-work-study"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "b23dfe13",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"A woman works on her laptop from home\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "d12783c3",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy"
+                          },
+                          "elements": [
+                            {
+                              "id": "05c27352",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-laptop-orange.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "9b5391b7",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "Work &amp; Study from Home",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "1d208bd8",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Stay connected and productive.</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "id": "83d02287",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card"
+                      },
+                      "elements": [
+                        {
+                          "id": "fd177666",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt"
+                          },
+                          "elements": [
+                            {
+                              "id": "3914d87d",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/connected-family.webp",
+                                  "alt": "A family uses phones and a tablet together at home",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-connected-family"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "b9a72fe9",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"A family uses phones and a tablet together at home\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "dc60da2e",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy"
+                          },
+                          "elements": [
+                            {
+                              "id": "6ed7b514",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-orange.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "7580143f",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "isInner": false,
+                              "settings": {
+                                "title": "Connect the Whole Family",
+                                "header_size": "h3"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "2681a413",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p>Internet for everyone at home.</p>"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "400f4190",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-why-choose-us"
+          },
+          "elements": [
+            {
+              "id": "6f0949a1",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-split"
+              },
+              "elements": [
+                {
+                  "id": "62479f00",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-photo-alt"
+                  },
+                  "elements": [
+                    {
+                      "id": "f1974a82",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "isInner": false,
+                      "settings": {
+                        "image": {
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/customer-support.webp",
+                          "alt": "A customer support representative wearing a headset",
+                          "source": "url",
+                          "id": "",
+                          "size": ""
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-photo uf-photo-customer-support"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d4778fa8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p><span data-uf-alt=\"A customer support representative wearing a headset\" aria-hidden=\"true\"></span></p>",
+                        "_css_classes": "uf-alt-widget"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "87e3c5b8",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack"
+                  },
+                  "elements": [
+                    {
+                      "id": "df24ae22",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Your trusted fibre partner</p>",
+                        "_css_classes": "uf-eyebrow"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a3a9c840",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "More Than Just an Internet Plan",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d60e26ab",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>We’re here to help you find the right fibre plan for your home.</p>",
+                        "_css_classes": "uf-lede"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "1b277e42",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-why-list"
+                      },
+                      "elements": [
+                        {
+                          "id": "9c0d58f2",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "8d3eb145",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-shield-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "99ff922a",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><strong>Authorised Unifi Reseller</strong><span>Genuine plans with application assistance.</span></p>",
+                                "_css_classes": "uf-benefit-text"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "c3d007d7",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "e8738558",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-gift-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "28848bfb",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><strong>Available Promotions</strong><span>Explore available savings and device offers.</span></p>",
+                                "_css_classes": "uf-benefit-text"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "055f4339",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "7a51ddf3",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-users-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "ff894c9f",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><strong>Friendly Consultation</strong><span>Find a plan that suits your home.</span></p>",
+                                "_css_classes": "uf-benefit-text"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "8c0d5aad",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit"
+                          },
+                          "elements": [
+                            {
+                              "id": "538c1e6f",
+                              "elType": "widget",
+                              "widgetType": "image",
+                              "isInner": false,
+                              "settings": {
+                                "image": {
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-headset-blue.png",
+                                  "alt": "",
+                                  "source": "url",
+                                  "id": "",
+                                  "size": ""
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon"
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "70f0fde5",
+                              "elType": "widget",
+                              "widgetType": "text-editor",
+                              "isInner": false,
+                              "settings": {
+                                "editor": "<p><strong>After-Sales Assistance</strong><span>Get help with your application and activation.</span></p>",
+                                "_css_classes": "uf-benefit-text"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f0e54096",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-application-process"
+          },
+          "elements": [
+            {
+              "id": "3336e62c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow"
+              },
+              "elements": [
+                {
+                  "id": "29161420",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head"
+                  },
+                  "elements": [
+                    {
+                      "id": "03eb7748",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Get Connected in <span class=\"uf-accent\">4 Easy Steps</span>",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "3a1e7825",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Applying for Unifi Fibre is simple.</p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "c352991a",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-four uf-steps"
+                  },
+                  "elements": [
+                    {
+                      "id": "660d9025",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step"
+                      },
+                      "elements": [
+                        {
+                          "id": "75f08014",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "isInner": false,
+                          "settings": {
+                            "image": {
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-location-blue.png",
+                              "alt": "",
+                              "source": "url",
+                              "id": "",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "ac0462ae",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "isInner": false,
+                          "settings": {
+                            "title": "Check Coverage",
+                            "header_size": "h3"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "7916645d",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Check fibre availability at your address.</p>"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "67906598",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step"
+                      },
+                      "elements": [
+                        {
+                          "id": "9a592b93",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "isInner": false,
+                          "settings": {
+                            "image": {
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-clipboard-blue.png",
+                              "alt": "",
+                              "source": "url",
+                              "id": "",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "2819e4ff",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "isInner": false,
+                          "settings": {
+                            "title": "Choose Your Plan",
+                            "header_size": "h3"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "91953052",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Choose your preferred plan and apply online.</p>"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "c83774e5",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step"
+                      },
+                      "elements": [
+                        {
+                          "id": "fd10ca60",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "isInner": false,
+                          "settings": {
+                            "image": {
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-calendar-blue.png",
+                              "alt": "",
+                              "source": "url",
+                              "id": "",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "0c15fb51",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "isInner": false,
+                          "settings": {
+                            "title": "Installation",
+                            "header_size": "h3"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d9f557c8",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Our team will assist with installation arrangements.</p>"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "87f3d4c0",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step"
+                      },
+                      "elements": [
+                        {
+                          "id": "f8f7244a",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "isInner": false,
+                          "settings": {
+                            "image": {
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-blue.png",
+                              "alt": "",
+                              "source": "url",
+                              "id": "",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "d2d39e9f",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "isInner": false,
+                          "settings": {
+                            "title": "Get Connected",
+                            "header_size": "h3"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "78d586c1",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p>Enjoy your Unifi Fibre connection at home.</p>"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "7eeb1a52",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "isInner": false,
+                  "settings": {
+                    "text": "Apply Online Now",
+                    "link": {
+                      "url": "https://unifi-fibre.co/apply-unifi-home/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_css_classes": "uf-btn uf-center"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cc5c6d93",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-faq"
+          },
+          "elements": [
+            {
+              "id": "273d62ed",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow"
+              },
+              "elements": [
+                {
+                  "id": "801b5bf8",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head"
+                  },
+                  "elements": [
+                    {
+                      "id": "fe51944a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Frequently Asked Questions",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "fa837fd4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Everything you need to know before applying.</p>"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "cd03041b",
+                  "elType": "widget",
+                  "widgetType": "accordion",
+                  "isInner": false,
+                  "settings": {
+                    "tabs": [
+                      {
+                        "_id": "5f48828",
+                        "tab_title": "Is Unifi Fibre available at my address?",
+                        "tab_content": "<p>Visit the <a href=\"https://unifi-fibre.co/check-coverage/\">coverage check page</a> and provide your installation address so the team can check fibre availability.</p>"
+                      },
+                      {
+                        "_id": "9bcff62",
+                        "tab_title": "How does the FREE 6 MONTHS promotion work?",
+                        "tab_content": "<p>The offer includes six months free on selected plans. The contract varies by package. Ask the sales team to confirm eligibility and when the free months will be applied.</p>"
+                      },
+                      {
+                        "_id": "8e31d35",
+                        "tab_title": "What is the contract period?",
+                        "tab_content": "<p>It depends on the plan and offer. The displayed home fibre options have contracts of 24, 27, 30 or 36 months. Check the contract shown on the option you select.</p>"
+                      },
+                      {
+                        "_id": "efc7942",
+                        "tab_title": "Is the Wi-Fi router included?",
+                        "tab_content": "<p>Yes. The home fibre plans listed above include a Wi-Fi router. Check the router listed for your plan and confirm the hardware with the sales team.</p>"
+                      },
+                      {
+                        "_id": "17f3fd0",
+                        "tab_title": "Are there any installation charges?",
+                        "tab_content": "<p>Standard installation is free and includes up to 50 metres of internal fibre. Concealed, ceiling and customised wiring may incur separate contractor charges.</p>"
+                      },
+                      {
+                        "_id": "a82ed51",
+                        "tab_title": "How long does installation take?",
+                        "tab_content": "<p>Installation arrangements depend on your address and appointment availability. Ask the sales team to confirm the expected timing for your application.</p>"
+                      },
+                      {
+                        "_id": "45dcfe2",
+                        "tab_title": "Can I upgrade my plan in the future?",
+                        "tab_content": "<p>Ask the sales team to check upgrade options for your address and confirm any changes to your contract or promotion before switching.</p>"
+                      },
+                      {
+                        "_id": "73e129c",
+                        "tab_title": "How do I apply for Unifi Fibre?",
+                        "tab_content": "<p>Choose a plan and complete the <a href=\"https://unifi-fibre.co/apply-unifi-home/\">online application form</a>. Confirm your promotion with the sales team during the application process.</p>"
+                      }
+                    ],
+                    "title_html_tag": "h3",
+                    "_css_classes": "uf-faq-list"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "36d3907c",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-final-cta"
+          },
+          "elements": [
+            {
+              "id": "8f16aae4",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-split"
+              },
+              "elements": [
+                {
+                  "id": "5223518b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack"
+                  },
+                  "elements": [
+                    {
+                      "id": "1d61d22a",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-photo-alt"
+                      },
+                      "elements": [
+                        {
+                          "id": "3a64bf60",
+                          "elType": "widget",
+                          "widgetType": "image",
+                          "isInner": false,
+                          "settings": {
+                            "image": {
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/router-promo.webp",
+                              "alt": "Illustrative white Wi-Fi router with four upright antennas",
+                              "source": "url",
+                              "id": "",
+                              "size": ""
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-photo uf-photo-router-promo"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "e2924717",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "isInner": false,
+                          "settings": {
+                            "editor": "<p><span data-uf-alt=\"Illustrative white Wi-Fi router with four upright antennas\" aria-hidden=\"true\"></span></p>",
+                            "_css_classes": "uf-alt-widget"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "6bf3395c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Router shown for illustration.</p>",
+                        "_css_classes": "uf-image-note"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "536b02c6",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack"
+                  },
+                  "elements": [
+                    {
+                      "id": "c1d9eeba",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "isInner": false,
+                      "settings": {
+                        "title": "Ready for Faster Home Internet?",
+                        "header_size": "h2"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "24b6b885",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "isInner": false,
+                      "settings": {
+                        "editor": "<p>Check your coverage and discover the right Unifi Fibre plan for your home.</p>"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ee53f46d",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-actions"
+                      },
+                      "elements": [
+                        {
+                          "id": "6b3eea9f",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Check Coverage",
+                            "link": {
+                              "url": "https://unifi-fibre.co/check-coverage/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-orange"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "e04fb611",
+                          "elType": "widget",
+                          "widgetType": "button",
+                          "isInner": false,
+                          "settings": {
+                            "text": "Apply Online Now",
+                            "link": {
+                              "url": "https://unifi-fibre.co/apply-unifi-home/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5cd7d146",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-home-terms"
+          },
+          "elements": [
+            {
+              "id": "82989e64",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-stack"
+              },
+              "elements": [
+                {
+                  "id": "996e2ffd",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "isInner": false,
+                  "settings": {
+                    "title": "Homepage Terms and Conditions",
+                    "header_size": "h2"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "98f9891e",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "isInner": false,
+                  "settings": {
+                    "editor": "<ul>\n    <li>Displayed prices exclude 6% service tax.</li>\n    <li>Free standard installation covers up to 50 metres of internal fibre cabling. External contractors may charge for concealed, ceiling or customised wiring.</li>\n    <li>New Unifi Home registrations require an RM100 advance payment within 10 days after installation is complete.</li>\n    <li>Contract periods vary by plan and promotion. Confirm your selected offer and its eligibility with the sales team before applying.</li>\n    <li>See the existing <a href=\"https://unifi-fibre.co/terms-conditions/\">Terms and Conditions</a> for more information.</li>\n  </ul>"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "32d3a1c8",
+              "elType": "widget",
+              "widgetType": "html",
+              "isInner": false,
+              "settings": {
+                "html": "<style>\n/* Homepage only. Import as written so the root selector applies to the root itself.\n   The selectors support standalone markup and Elementor full-width flex containers. */\n.uf-home-v3 {\n  --uf-blue: #2400df;\n  --uf-orange: #ff6600;\n  --uf-orange-text: #c14900;\n  --uf-navy: #100b36;\n  --uf-ink: #333333;\n  --uf-muted: #5c586a;\n  --uf-lavender: #f5f2ff;\n  --uf-white: #fff;\n  --uf-warm: #faf8f5;\n  --uf-border: #e8e5f0;\n  --uf-gap: 24px;\n  --uf-gutter: 32px;\n  --uf-section-y: 80px;\n  --uf-radius: 16px;\n  --uf-shadow: 0 12px 32px #100b360b;\n  --uf-heading: Poppins, 'Trebuchet MS', system-ui, sans-serif;\n  display: block;\n  margin: 0;\n  width: 100%;\n  max-width: none;\n  padding: 0;\n  gap: 0;\n  color: var(--uf-ink);\n  background: white;\n  font: 400 1rem/1.55 Inter, system-ui, sans-serif;\n  text-align: left;\n  isolation: isolate;\n}\n.uf-home-v3 *, .uf-home-v3 *::before, .uf-home-v3 *::after { box-sizing: border-box; }\n.uf-home-v3 :where(.e-con, .elementor-widget, .elementor-widget-container) { min-width: 0; }\n.uf-home-v3 :where(.e-con) { padding: 0; --padding-inline-start: 0px; --padding-inline-end: 0px; --padding-block-start: 0px; --padding-block-end: 0px; }\n.uf-home-v3 :where(.elementor-widget) { width: auto; margin: 0; --kit-widget-spacing: 0px; }\n.uf-home-v3 :where(.elementor-widget-text-editor, .elementor-widget-heading) { align-self: stretch; }\n.uf-home-v3 :is(h1,h2,h3,h4,p,ul,ol,dl,dd) { margin: 0; }\n.uf-home-v3 :is(h1,h2,h3,h4,.uf-price) { font-family: var(--uf-heading); }\n.uf-home-v3 :is(h1,h2,h3,h4) { color: var(--uf-navy); font-weight: 800; text-wrap: balance; }\n.uf-home-v3 h1 { font-size: clamp(3rem, 3.9vw, 3.5rem); line-height: 1.05; letter-spacing: -.055em; color: var(--uf-blue); }\n.uf-home-v3 h2 { font-size: clamp(2.25rem, 3vw, 2.5rem); line-height: 1.14; letter-spacing: -.04em; }\n.uf-home-v3 h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.025em; }\n.uf-home-v3 .uf-accent { color: var(--uf-orange-text); }\n.uf-home-v3 .uf-section { display: block; padding-block: var(--uf-section-y); width: 100%; }\n.uf-home-v3 .uf-shell { width: min(1280px, calc(100% - var(--uf-gutter) * 2)); max-width: none; margin-inline: auto; }\n.uf-home-v3 .uf-flow { display: grid; gap: var(--uf-gap); }\n.uf-home-v3 .uf-stack { display: grid; gap: 12px; }\n.uf-home-v3 .uf-section-head { text-align: center; max-width: 720px; margin-inline: auto; }\n.uf-home-v3 .uf-section-head p, .uf-home-v3 .uf-lede { color: var(--uf-muted); }\n.uf-home-v3 .uf-eyebrow, .uf-home-v3 .uf-section-head .uf-eyebrow p { color: var(--uf-blue); font-size: .78rem; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }\n.uf-home-v3 .uf-btn :is(a,.elementor-button), .uf-home-v3 a.uf-btn {\n  display: inline-flex;\n  width: fit-content;\n  max-width: 100%;\n  min-height: 46px;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  padding: 10px 17px;\n  border: 1px solid var(--uf-blue);\n  border-radius: 10px;\n  background: var(--uf-blue);\n  color: white;\n  font: 750 .91rem/1.35 Inter, system-ui, sans-serif;\n  text-decoration: none;\n}\n.uf-home-v3 .uf-btn :is(a,.elementor-button):hover, .uf-home-v3 a.uf-btn:hover { background: #1a00a0; color: white; }\n.uf-home-v3 .uf-btn-outline :is(a,.elementor-button), .uf-home-v3 a.uf-btn-outline { background: transparent; color: var(--uf-blue); }\n.uf-home-v3 .uf-btn-white :is(a,.elementor-button), .uf-home-v3 a.uf-btn-white { background: transparent; color: white; border-color: white; }\n.uf-home-v3 .uf-btn-orange :is(a,.elementor-button), .uf-home-v3 a.uf-btn-orange { background: var(--uf-orange); color: #211039; border-color: var(--uf-orange); }\n.uf-home-v3 .uf-btn-orange :is(a,.elementor-button):hover, .uf-home-v3 a.uf-btn-orange:hover { background: #ff8b42; color: #211039; }\n.uf-home-v3 :focus-visible { outline: 3px solid #3e55d7; outline-offset: 3px; }\n.uf-home-v3 .uf-final-cta :focus-visible { outline-color: white; }\n.uf-home-v3 .uf-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }\n.uf-home-v3 .uf-photo img, .uf-home-v3 .uf-photo-wrap img { display: block; width: 100%; height: auto; border-radius: var(--uf-radius); }\n.uf-home-v3 .uf-icon { flex: none; display: grid; place-items: center; width: 43px; height: 43px; border-radius: 50%; background: var(--uf-lavender); }\n.uf-home-v3 .uf-icon img { display: block; width: 23px; height: 23px; object-fit: contain; }\n.uf-home-v3 .uf-sr, .uf-home-v3 .uf-photo-alt [data-uf-alt] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }\n.uf-home-v3 :is(.uf-photo-alt .uf-alt-widget,.uf-runtime) { display: none; }\n\n/* Hero and coverage handoff */\n.uf-home-v3 .uf-hero { background: radial-gradient(ellipse at 92% 25%, #eee8ff, transparent 56%), var(--uf-warm); }\n.uf-home-v3 .uf-hero-layout { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(28px, 4vw, 64px); }\n.uf-home-v3 .uf-hero-copy { gap: 20px; }\n.uf-home-v3 .uf-hero h1 .uf-accent { display: block; }\n.uf-home-v3 .uf-hero .uf-eyebrow p { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #e1d8ff; background: white; border-radius: 100px; padding: 6px 11px; }\n.uf-home-v3 .uf-hero .uf-eyebrow p::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--uf-orange); }\n.uf-home-v3 .uf-hero .uf-lede { max-width: 475px; }\n.uf-home-v3 .uf-hero picture { display: block; border-radius: 24px; }\n.uf-home-v3 .uf-hero .uf-photo-wrap { border-radius: 24px; background: #e9dffd; box-shadow: 0 19px 48px #210c571c; }\n.uf-home-v3 .uf-hero .uf-photo-wrap img { border-radius: inherit; }\n.uf-home-v3 .uf-hero-benefits { display: flex; flex-wrap: wrap; gap: 12px 17px; }\n.uf-home-v3 .uf-benefit { display: flex; min-width: 0; align-items: center; gap: 10px; }\n.uf-home-v3 .uf-hero-benefits .uf-benefit { flex: 0 1 auto; color: var(--uf-navy); font-weight: 700; font-size: .86rem; line-height: 1.25; }\n.uf-home-v3 .uf-hero-benefits .uf-icon { width: 35px; height: 35px; }\n.uf-home-v3 .uf-hero-benefits .uf-icon img { width: 20px; height: 20px; }\n.uf-home-v3 .uf-coverage-bar { padding-block: 20px 0; }\n.uf-home-v3 .uf-coverage-panel { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 16px; background: var(--uf-lavender); border: 1px solid var(--uf-border); padding: 19px 23px; border-radius: var(--uf-radius); box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-coverage-panel .uf-icon { width: 49px; height: 49px; background: white; }\n.uf-home-v3 .uf-coverage-copy { gap: 3px; }\n.uf-home-v3 .uf-coverage-copy h2 { font-size: clamp(1.14rem, 2vw, 1.42rem); letter-spacing: -.02em; text-wrap: initial; }\n.uf-home-v3 .uf-coverage-copy p { font-size: .94rem; color: var(--uf-muted); }\n\n/* The home plans share visible, editable default prices. JS changes their text in place. */\n.uf-home-v3 .uf-home-packages .uf-flow, .uf-home-v3 .uf-lifestyle .uf-flow, .uf-home-v3 .uf-application-process .uf-flow { gap: 35px; }\n.uf-home-v3 .uf-plans { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: stretch; }\n.uf-home-v3 .uf-plan { position: relative; display: flex; flex-direction: column; gap: 14px; background: white; padding: 16px 14px; border: 1px solid var(--uf-border); border-radius: var(--uf-radius); box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-plan-featured { border: 2px solid var(--uf-blue); padding: 15px 13px; background: #fcfaff; }\n.uf-home-v3 .uf-plan-intro { gap: 7px; }\n.uf-home-v3 .uf-plan-intro:not(:has(.uf-plan-label)) { padding-top: 1.55rem; }\n.uf-home-v3 .uf-plan-intro h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); }\n.uf-home-v3 .uf-plan-intro .uf-lede { font-size: .875rem; min-height: 3.9em; }\n.uf-home-v3 .uf-plan-label { color: var(--uf-muted); font-size: .72rem; letter-spacing: .07em; font-weight: 800; text-transform: uppercase; }\n.uf-home-v3 .uf-plan-featured .uf-plan-label { color: var(--uf-blue); }\n.uf-home-v3 .uf-offer-badge { min-height: 38px; display: flex; align-items: start; }\n.uf-home-v3 .uf-offer-badge span { display: inline-block; padding: 5px 8px; border-radius: 6px; background: var(--uf-lavender); color: var(--uf-blue); font-size: .78rem; line-height: 1.35; font-weight: 800; }\n.uf-home-v3 .uf-plan-featured .uf-offer-badge span { background: var(--uf-blue); color: white; }\n.uf-home-v3 .uf-specs { display: grid; gap: 7px; border-top: 1px solid var(--uf-border); border-bottom: 1px solid var(--uf-border); padding-block: 11px; font-size: .81rem; }\n.uf-home-v3 .uf-specs div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 9px; }\n.uf-home-v3 .uf-specs dt { color: var(--uf-muted); }\n.uf-home-v3 .uf-specs dd { text-align: right; color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px; color: var(--uf-navy); }\n.uf-home-v3 .uf-price strong { color: var(--uf-blue); font-size: clamp(1.85rem, 2.5vw, 2.4rem); letter-spacing: -.055em; line-height: 1; }\n.uf-home-v3 .uf-price small { color: var(--uf-muted); font-size: .78rem; }\n.uf-home-v3 .uf-offer-info { min-height: 114px; font-size: .85rem; color: var(--uf-muted); }\n.uf-home-v3 .uf-offer-info .uf-price { margin-bottom: 6px; }\n.uf-home-v3 .uf-offer-device { color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-options fieldset { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 4px; }\n.uf-home-v3 .uf-options legend { padding: 0 0 5px; font-size: .87rem; font-weight: 750; color: var(--uf-navy); }\n.uf-home-v3 .uf-options label { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 6px; border: 1px solid var(--uf-border); border-radius: 8px; background: white; color: var(--uf-navy); cursor: pointer; font-size: .81rem; line-height: 1.2; }\n.uf-home-v3 .uf-options label:has(input:checked) { border-color: var(--uf-blue); background: var(--uf-lavender); color: var(--uf-blue); }\n.uf-home-v3 .uf-options input { width: 16px; height: 16px; margin: 0; flex: none; accent-color: var(--uf-blue); }\n.uf-home-v3 .uf-plan .uf-btn { margin-top: auto; }\n.uf-home-v3 .uf-plan :is(.uf-btn a,a.uf-btn) { width: 100%; }\n.uf-home-v3 .uf-plans-note { margin-top: -15px; max-width: 720px; margin-inline: auto; text-align: center; color: var(--uf-muted); font-size: .9rem; }\n.uf-home-v3 .uf-noscript-note { font-size: .86rem; color: var(--uf-muted); }\n.uf-home-v3 .uf-benefits-bar { background: var(--uf-lavender); padding-block: 27px; }\n.uf-home-v3 .uf-four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--uf-gap); }\n.uf-home-v3 .uf-benefits-bar .uf-benefit { padding-inline-start: 14px; }\n.uf-home-v3 .uf-benefits-bar .uf-benefit + .uf-benefit { border-inline-start: 1px solid #dcd3f7; }\n.uf-home-v3 .uf-benefits-bar .uf-icon { background: white; }\n.uf-home-v3 .uf-benefit-text { line-height: 1.35; }\n.uf-home-v3 .uf-benefit-text strong { display: block; color: var(--uf-navy); }\n.uf-home-v3 .uf-benefit-text span { font-size: .9rem; color: var(--uf-muted); }\n\n/* Netflix comparison rows */\n.uf-home-v3 .uf-netflix-packages { background: #17112c; color: white; }\n.uf-home-v3 .uf-netflix-packages h2, .uf-home-v3 .uf-netflix-packages h3 { color: white; }\n.uf-home-v3 .uf-netflix-packages .uf-flow { gap: 27px; }\n.uf-home-v3 .uf-netflix-head { max-width: 760px; }\n.uf-home-v3 .uf-netflix-head .uf-eyebrow { color: #ff9a9e; }\n.uf-home-v3 .uf-netflix-head p { color: #e2daef; }\n.uf-home-v3 .uf-netflix-list { display: grid; border: 1px solid #4a405e; border-radius: var(--uf-radius); background: #211936; }\n.uf-home-v3 .uf-netflix-row { display: grid; grid-template-columns: .8fr 1.1fr 2fr 1.05fr auto; align-items: center; gap: var(--uf-gap); padding: 19px 21px; }\n.uf-home-v3 .uf-netflix-row + .uf-netflix-row { border-top: 1px solid #4a405e; }\n.uf-home-v3 .uf-netflix-row :is(.uf-netflix-detail,.uf-netflix-tier) { font-size: .9rem; color: #e2daef; }\n.uf-home-v3 .uf-netflix-tier strong { display: block; color: white; }\n.uf-home-v3 .uf-netflix-row .uf-price :is(strong,small) { color: white; }\n.uf-home-v3 .uf-netflix-row .uf-price strong { font-size: 1.55rem; }\n.uf-home-v3 .uf-netflix-row del { font-size: .77rem; color: #d0c5df; }\n\n/* Lifestyle and support use different compositions. */\n.uf-home-v3 .uf-life-card { display: grid; align-content: start; gap: 0; background: white; border: 1px solid var(--uf-border); border-radius: var(--uf-radius); overflow: hidden; box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-life-card .uf-photo img { border-radius: 0; aspect-ratio: 3/2; object-fit: cover; }\n.uf-home-v3 .uf-life-copy { padding: 16px; gap: 9px; }\n.uf-home-v3 .uf-life-copy .uf-icon { background: #fff1e8; }\n.uf-home-v3 .uf-life-copy p { color: var(--uf-muted); font-size: .92rem; }\n.uf-home-v3 .uf-why-choose-us { background: var(--uf-lavender); }\n.uf-home-v3 .uf-split { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; gap: clamp(26px, 5vw, 70px); }\n.uf-home-v3 .uf-why-choose-us .uf-photo img { box-shadow: 0 16px 40px #21124a19; }\n.uf-home-v3 .uf-why-list { display: grid; }\n.uf-home-v3 .uf-why-list .uf-benefit { padding-block: 12px; border-bottom: 1px solid #e2dbf6; }\n.uf-home-v3 .uf-why-list .uf-benefit:last-child { border: 0; }\n.uf-home-v3 .uf-why-list .uf-icon { background: white; }\n\n/* Process, questions, closing CTA and legal */\n.uf-home-v3 .uf-steps { align-items: stretch; }\n.uf-home-v3 .uf-step { position: relative; gap: 8px; text-align: center; align-content: start; }\n.uf-home-v3 .uf-step .uf-icon { margin: 0 auto 7px; width: 67px; height: 67px; }\n.uf-home-v3 .uf-step .uf-icon img { width: 32px; height: 32px; }\n.uf-home-v3 .uf-step p { color: var(--uf-muted); font-size: .94rem; }\n.uf-home-v3 .uf-step:not(:last-child)::after { content: ''; position: absolute; pointer-events: none; top: 33px; height: 1px; width: calc(100% - 66px); left: calc(50% + 45px); background: #ded5ff; }\n.uf-home-v3 .uf-center { justify-self: center; text-align: center; }\n.uf-home-v3 .uf-faq { background: var(--uf-warm); }\n.uf-home-v3 .uf-faq-list { width: 100%; max-width: 1000px; margin-inline: auto; display: grid; gap: 9px; }\n.uf-home-v3 .uf-faq-list :is(details,.elementor-accordion-item) { background: white; border: 1px solid var(--uf-border); border-radius: 12px; }\n.uf-home-v3 .uf-faq-list :is(summary,.elementor-tab-title) { min-height: 53px; padding: 14px 18px; cursor: pointer; color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-faq-list summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; list-style: none; }\n.uf-home-v3 .uf-faq-list summary::-webkit-details-marker { display: none; }\n.uf-home-v3 .uf-faq-list summary::after { content: '+'; color: var(--uf-blue); font-size: 1.25rem; line-height: 1; }\n.uf-home-v3 .uf-faq-list details[open] > summary::after { content: '−'; }\n.uf-home-v3 .uf-faq-list :is(.uf-answer,.elementor-tab-content) { padding: 0 18px 15px; color: var(--uf-muted); }\n.uf-home-v3 .uf-faq-list .elementor-accordion-item + .elementor-accordion-item { border-top: 1px solid var(--uf-border); margin-top: 9px; }\n.uf-home-v3 .uf-final-cta { color: white; background: linear-gradient(105deg, #190a94, #2400df); }\n.uf-home-v3 .uf-final-cta h2 { color: white; }\n.uf-home-v3 .uf-final-cta .uf-split { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }\n.uf-home-v3 .uf-final-cta .uf-photo img { max-width: 470px; }\n.uf-home-v3 .uf-final-cta p { color: #f0ebff; }\n.uf-home-v3 .uf-image-note { color: #f0ebff; margin-top: 8px; font-size: .8rem; }\n.uf-home-v3 .uf-home-terms { background: white; padding-block: 40px; }\n.uf-home-v3 .uf-home-terms h2 { font-size: 1.42rem; }\n.uf-home-v3 .uf-home-terms ul { padding-left: 1.25em; }\n.uf-home-v3 .uf-home-terms li + li { margin-top: 5px; }\n.uf-home-v3 .uf-home-terms :is(p,li) { color: var(--uf-muted); font-size: .9rem; }\n.uf-home-v3 :is(.uf-answer,.uf-home-terms) a { color: var(--uf-blue); text-decoration: underline; text-underline-offset: .18em; }\n\n@media (max-width: 1160px) {\n  .uf-home-v3 .uf-plans { grid-template-columns: repeat(6, minmax(0,1fr)); }\n  .uf-home-v3 .uf-plan { grid-column: span 2; }\n  .uf-home-v3 .uf-plan:nth-child(4) { grid-column: 2 / span 2; }\n  .uf-home-v3 .uf-plan:nth-child(5) { grid-column: 4 / span 2; }\n}\n@media (max-width: 1024px) {\n  .uf-home-v3 { --uf-section-y: 60px; --uf-gutter: 24px; --uf-gap: 20px; }\n  .uf-home-v3 h1 { font-size: clamp(2.375rem, 4.5vw, 2.75rem); }\n  .uf-home-v3 h2 { font-size: 2rem; }\n  .uf-home-v3 .uf-netflix-row { gap: 13px; padding-inline: 14px; }\n  .uf-home-v3 .uf-lifestyle .uf-four { grid-template-columns: repeat(2,minmax(0,1fr)); }\n  .uf-home-v3 .uf-benefits-bar .uf-four { gap: 8px; }\n  .uf-home-v3 .uf-hero .uf-btn a { padding-inline: 12px; font-size: .85rem; }\n  .uf-home-v3 .uf-hero-benefits { gap: 9px; }\n  .uf-home-v3 .uf-hero-benefits .uf-benefit { gap: 6px; }\n}\n@media (max-width: 767px) {\n  .uf-home-v3 { --uf-section-y: 40px; --uf-gutter: 20px; --uf-gap: 16px; --uf-radius: 12px; }\n  .uf-home-v3 h1 { font-size: clamp(1.875rem, 8vw, 2.25rem); }\n  .uf-home-v3 h2 { font-size: 1.75rem; }\n  .uf-home-v3 .uf-hero-layout, .uf-home-v3 .uf-split, .uf-home-v3 .uf-final-cta .uf-split { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-hero-copy { gap: 15px; }\n  .uf-home-v3 .uf-hero .uf-btn a { padding-inline: 15px; }\n  .uf-home-v3 .uf-hero :is(.uf-photo-wrap,picture) { border-radius: 16px; }\n  .uf-home-v3 .uf-coverage-panel { grid-template-columns: auto minmax(0,1fr); padding: 14px; }\n  .uf-home-v3 .uf-coverage-panel .uf-btn { grid-column: 1 / -1; width: 100%; }\n  .uf-home-v3 .uf-coverage-panel .uf-btn a { width: 100%; }\n  .uf-home-v3 .uf-plans { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-plan:nth-child(n) { grid-column: auto; padding: 17px; }\n  .uf-home-v3 .uf-plan-intro:not(:has(.uf-plan-label)) { padding-top: 0; }\n  .uf-home-v3 .uf-plan-intro .uf-lede, .uf-home-v3 .uf-offer-badge, .uf-home-v3 .uf-offer-info { min-height: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-four { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 10px; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit { padding-inline: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit + .uf-benefit { border: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-icon { width: 32px; height: 32px; }\n  .uf-home-v3 .uf-benefits-bar .uf-icon img { width: 19px; height: 19px; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit-text { font-size: .86rem; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit-text span { font-size: .8rem; }\n  .uf-home-v3 .uf-netflix-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; padding: 16px; }\n  .uf-home-v3 .uf-netflix-detail { grid-column: 1 / -1; }\n  .uf-home-v3 .uf-netflix-row .uf-btn { justify-self: end; }\n  .uf-home-v3 .uf-steps { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px 15px; }\n  .uf-home-v3 .uf-step:not(:last-child)::after { display: none; }\n  .uf-home-v3 .uf-final-cta .uf-actions { display: grid; }\n  .uf-home-v3 .uf-final-cta .uf-actions .uf-btn, .uf-home-v3 .uf-final-cta .uf-actions .uf-btn a { width: 100%; }\n}\n@media (max-width: 479px) {\n  .uf-home-v3 .uf-lifestyle .uf-four { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-hero-benefits { column-gap: 9px; }\n  .uf-home-v3 .uf-hero-benefits .uf-benefit { gap: 5px; font-size: .755rem; }\n  .uf-home-v3 .uf-hero-benefits .uf-icon { width: 27px; height: 27px; }\n  .uf-home-v3 .uf-hero-benefits .uf-icon img { width: 16px; height: 16px; }\n}\n\n</style>\n<script>\n/* Package amounts are in MYR. Each entry represents one mutually exclusive offer.\n   All home plan prices are supplied reference data pending owner approval. */\n(() => {\n  'use strict';\n\n  const packages = {\n    '100': {\n      speed: '100Mbps', upload: '50Mbps', router: 'Wi-Fi 6 Router',\n      description: 'For smaller households, apartments and everyday browsing.',\n      offers: [{ id: 'free', fee: 89, freeMonths: 6, contract: 27 }],\n    },\n    '300': {\n      speed: '300Mbps', upload: '50Mbps', router: 'Wi-Fi 6 Router', tier: 'Great value',\n      description: 'For families, home offices and everyday entertainment.',\n      offers: [\n        { id: 'camera', fee: 59, introMonths: 10, regularFee: 129, device: '1 × AI Indoor Camera', contract: 27 },\n        { id: 'free', fee: 129, freeMonths: 6, contract: 30 },\n        { id: 'tv43', fee: 129, addOn: 20, device: '43-inch Smart TV', contract: 36 },\n      ],\n    },\n    '500': {\n      speed: '500Mbps', upload: '100Mbps', router: 'Wi-Fi 6 Router', tier: 'Higher speed',\n      description: 'For streaming, gaming and multiple connected devices.',\n      offers: [\n        { id: 'camera', fee: 79, introMonths: 10, regularFee: 149, device: '1 × AI Indoor Camera', contract: 27 },\n        { id: 'free', fee: 149, freeMonths: 6, contract: 30 },\n        { id: 'tv55', fee: 149, addOn: 20, device: '55-inch Smart TV', contract: 36 },\n        { id: 'tv65', fee: 149, addOn: 40, device: '65-inch Smart TV', contract: 36 },\n      ],\n    },\n    '1000': {\n      speed: '1Gbps', upload: '500Mbps', router: 'Wi-Fi 7 Router',\n      description: 'For larger households with demanding connected lifestyles.',\n      // Non-selectable reference. Availability needs owner confirmation.\n      regularReference: { fee: 249, contract: 24 },\n      offers: [\n        { id: 'free', fee: 249, freeMonths: 6, contract: 30 },\n        { id: 'tv65', fee: 249, addOn: 20, device: '65-inch Smart TV', contract: 36 },\n        { id: 'tv75', fee: 249, addOn: 40, device: '75-inch Smart TV', contract: 36 },\n      ],\n    },\n    '2000': {\n      speed: '2Gbps', upload: '1Gbps', router: 'Wi-Fi 7 Router',\n      description: 'For demanding households with several high-bandwidth devices.',\n      offers: [{ id: 'standard', fee: 319, contract: 24 }],\n    },\n  };\n\n  function displayOffer(offer) {\n    const { fee, freeMonths, introMonths, regularFee, addOn, device, contract } = offer;\n    const total = fee + (addOn || 0);\n    let badge = 'Home fibre';\n    let description = 'Monthly plan fee.';\n    let option = badge;\n    if (introMonths) {\n      badge = `RM${fee}/mth + free AI Indoor Camera`;\n      description = `First ${introMonths} months, then RM${regularFee}/mth.`;\n      option = 'Intro price + free camera';\n    } else if (freeMonths) {\n      badge = `Free ${freeMonths} months`;\n      description = `Includes ${freeMonths} months free, subject to promotion terms.`;\n      option = badge;\n    } else if (addOn) {\n      badge = 'Smart TV bundle';\n      description = `RM${fee}/mth fibre plan + RM${addOn}/mth TV add-on.`;\n      option = device;\n    }\n    return {\n      badge, description, option,\n      price: `RM${total}`,\n      unit: addOn ? '/mth total' : '/mth',\n      contract: `${contract} months`,\n      device: device ? (introMonths ? `${device} included free` : device) : '',\n    };\n  }\n\n  // The build uses the same formatter to seed editable, static Elementor defaults.\n  if (typeof module === 'object' && module.exports) {\n    module.exports = { packages, displayOffer };\n  }\n  if (typeof document === 'undefined') return;\n\n  function start() {\n    let instance = 0;\n    document.querySelectorAll('.uf-home-v3').forEach((root) => {\n      // Elementor's URL-only media control can omit the alt on remote images.\n      root.querySelectorAll('[class*=\"uf-photo-\"]').forEach((widget) => {\n        const context = widget.closest('.uf-photo-alt');\n        const image = widget.querySelector('img');\n        const alt = context?.querySelector('[data-uf-alt]')?.getAttribute('data-uf-alt');\n        if (image && alt) image.alt = alt;\n      });\n\n      for (const [key, item] of Object.entries(packages)) {\n        root.querySelectorAll(`.uf-plan-${key}`).forEach((card) => {\n          const controls = card.querySelector('.uf-options');\n          const status = card.querySelector('.uf-promo-status');\n          if (!controls || !status || controls.dataset.ready) return;\n          controls.dataset.ready = 'true';\n          if (item.offers.length === 1) return;\n\n          const group = document.createElement('fieldset');\n          const legend = document.createElement('legend');\n          const name = `uf-offer-${key}-${++instance}`;\n          legend.textContent = 'Choose your offer';\n          group.append(legend);\n\n          function show(offer) {\n            const view = displayOffer(offer);\n            for (const field of ['badge', 'price', 'unit', 'description', 'contract', 'device']) {\n              const element = card.querySelector(`[data-uf-field=\"${field}\"]`);\n              if (element) element.textContent = view[field];\n            }\n            status.textContent = `${view.badge}. ${view.price}${view.unit}. ${view.description} ${view.contract} contract. ${view.device}`;\n          }\n\n          item.offers.forEach((offer, index) => {\n            const label = document.createElement('label');\n            const input = document.createElement('input');\n            input.type = 'radio';\n            input.name = name;\n            input.value = offer.id;\n            input.checked = index === 0;\n            input.addEventListener('change', () => { if (input.checked) show(offer); });\n            label.append(input, document.createTextNode(displayOffer(offer).option));\n            group.append(label);\n          });\n          controls.replaceChildren(group);\n        });\n      }\n    });\n  }\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', start, { once: true });\n  } else {\n    start();\n  }\n})();\n\n</script>",
+                "_css_classes": "uf-runtime"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Unifi Fibre Homepage — Premium V3.1",
+  "type": "container"
+}
