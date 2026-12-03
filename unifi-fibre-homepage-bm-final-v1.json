@@ -1,0 +1,3620 @@
+{
+  "content": [
+    {
+      "id": "e9708e7",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "html_tag": "div",
+        "css_classes": "uf-home-v3",
+        "eael_parallax_layers_list": [],
+        "eael_cl_logics": []
+      },
+      "elements": [
+        {
+          "id": "647284e",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-hero",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "103c3101",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-hero-layout",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "2b1b8d10",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-hero-copy",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "9011418",
+                      "settings": {
+                        "editor": "<p>Internet Fibre Unifi untuk Rumah</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "5c4d5189",
+                      "settings": {
+                        "title": "Fibre Pantas, Stabil &amp; Berpatutan <span class=\"uf-accent\">untuk Keluarga Anda</span>",
+                        "header_size": "h1",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3e11c726",
+                      "settings": {
+                        "editor": "<p>Nikmati penstriman lancar, pembelajaran dalam talian, permainan dan kerja dari rumah dengan Unifi Fibre yang dipercayai.</p>",
+                        "_css_classes": "uf-lede",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "76c5a94f",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "html_tag": "div",
+                        "css_classes": "uf-actions",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "8fcc3d",
+                          "settings": {
+                            "text": "Lihat Pelan Fibre",
+                            "link": {
+                              "url": "#home-fibre-plans",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "58aa6485",
+                          "settings": {
+                            "text": "Semak Liputan",
+                            "link": {
+                              "url": "https://unifi-fibre.co/semak-liputan-unifi-fibre/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-outline",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "58d60fbe",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "html_tag": "div",
+                        "css_classes": "uf-hero-benefits",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": [],
+                        "width": {
+                          "unit": "%",
+                          "size": 100,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "559a8551",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": [],
+                            "width": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            },
+                            "flex_gap": {
+                              "column": "20",
+                              "row": "20",
+                              "isLinked": true,
+                              "unit": "px",
+                              "size": 20
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "4413dbd4",
+                              "settings": {
+                                "image": {
+                                  "id": 6989,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-blue-3.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "4d1ac8e6",
+                              "settings": {
+                                "editor": "<p>Internet Fibre<br>Pantas</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "104503da",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": [],
+                            "width": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "2a459a8",
+                              "settings": {
+                                "image": {
+                                  "id": 6990,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-tv-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "642229a3",
+                              "settings": {
+                                "editor": "<p>Sesuai untuk<br>Keluarga</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "305cef3a",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": [],
+                            "width": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "38d69450",
+                              "settings": {
+                                "image": {
+                                  "id": 6991,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-home-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "6d463e2a",
+                              "settings": {
+                                "editor": "<p>Stabil<br>&amp; Kukuh</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "28ef0a7b",
+                  "settings": {
+                    "html": "<picture><source media=\"(max-width: 767px)\" srcset=\"https://unifi-fibre.co/wp-content/uploads/2026/12/hero-family-mobile.webp\" width=\"540\" height=\"360\"><img src=\"https://unifi-fibre.co/wp-content/uploads/2026/12/hero-family-desktop.webp\" width=\"539\" height=\"358\" alt=\"Sebuah keluarga duduk di sofa sambil menggunakan tablet\" loading=\"eager\" fetchpriority=\"high\"></picture>",
+                    "_css_classes": "uf-photo-wrap",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "html",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "3b1da56f",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-coverage-bar",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "e1cff77",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-coverage-panel",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "24f04fa3",
+                  "settings": {
+                    "image": {
+                      "id": 6992,
+                      "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-location-blue-3.png"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "uf-icon",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "5a9a2ea8",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-coverage-copy",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "43261cf4",
+                      "settings": {
+                        "title": "Ada Liputan Unifi Fibre di Alamat Anda?",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6eccf72f",
+                      "settings": {
+                        "editor": "<p>Semak liputan fibre di kawasan anda.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "1f2add10",
+                  "settings": {
+                    "text": "Semak Liputan",
+                    "link": {
+                      "url": "https://unifi-fibre.co/semak-liputan-unifi-fibre/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_css_classes": "uf-btn",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "44f65b5b",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-home-packages",
+            "_element_id": "home-fibre-plans",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "3908b2ab",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "78cf972e",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "278ad818",
+                      "settings": {
+                        "editor": "<p>Pelan Kami</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2ba9c242",
+                      "settings": {
+                        "title": "Pelan Unifi Fibre untuk <span class=\"uf-accent\">Setiap Rumah</span>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "7645749f",
+                      "settings": {
+                        "editor": "<p>Pilih kelajuan internet yang sesuai untuk rumah anda dan terokai promosi terkini yang tersedia.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "9f3f77a",
+                  "settings": {
+                    "editor": "<p>Sahkan promosi pilihan anda semasa membuat permohonan.</p>",
+                    "_css_classes": "uf-plans-note",
+                    "eael_vto_writing_gradient_color_repeater": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "31001552",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-plans",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "43cf670b",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-100",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "7ef09d59",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "1b6caad4",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">PERCUMA 6 BULAN</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "24bd850f",
+                              "settings": {
+                                "title": "100Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "75e3798c",
+                              "settings": {
+                                "editor": "<p>Untuk isi rumah kecil, pangsapuri dan penggunaan internet harian.</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "f539ae",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Muat Turun</dt><dd>100Mbps</dd></div><div><dt>Muat Naik</dt><dd>50Mbps</dd></div><div><dt>Penghala</dt><dd>Penghala Wi-Fi 6</dd></div><div><dt>Kontrak</dt><dd><span data-uf-field=\"contract\" class=\"\">27 bulan</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "a525c9d",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM89</strong><small data-uf-field=\"unit\" class=\"\">/bulan</small></p><p><span data-uf-field=\"description\" class=\"\">Termasuk 6 bulan percuma, tertakluk pada terma promosi.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1c690b35",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "1e651747",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-300 uf-plan-featured",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "3d547c0c",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "17250e01",
+                              "settings": {
+                                "editor": "<p>Pilihan Berbaloi</p>",
+                                "_css_classes": "uf-plan-label",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "608cc439",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">RM59/bulan + kamera dalaman AI percuma</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "2d875df7",
+                              "settings": {
+                                "title": "300Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "578ff251",
+                              "settings": {
+                                "editor": "<p>Untuk keluarga, pejabat di rumah dan hiburan harian.</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "e2adc0a",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Muat Turun</dt><dd>300Mbps</dd></div><div><dt>Muat Naik</dt><dd>50Mbps</dd></div><div><dt>Penghala</dt><dd>Penghala Wi-Fi 6</dd></div><div><dt>Kontrak</dt><dd><span data-uf-field=\"contract\" class=\"\">27 bulan</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "523372f7",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM59</strong><small data-uf-field=\"unit\" class=\"\">/bulan</small></p><p><span data-uf-field=\"description\" class=\"\">10 bulan pertama, kemudian RM129/bulan.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\">1 × kamera dalaman AI disertakan percuma</span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6b000a44",
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">Aktifkan JavaScript untuk membandingkan tawaran bagi pelan ini.</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "html",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6d9445d2",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "7978e2b6",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-500 uf-plan-featured",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "7771ce9c",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "64933db1",
+                              "settings": {
+                                "editor": "<p>Kelajuan Lebih Tinggi</p>",
+                                "_css_classes": "uf-plan-label",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "25afdc13",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">RM79/bulan + kamera dalaman AI percuma</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "76f87b78",
+                              "settings": {
+                                "title": "500Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "2490b6c3",
+                              "settings": {
+                                "editor": "<p>Untuk penstriman, permainan dan penggunaan beberapa peranti serentak.</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "2947c0bb",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Muat Turun</dt><dd>500Mbps</dd></div><div><dt>Muat Naik</dt><dd>100Mbps</dd></div><div><dt>Penghala</dt><dd>Penghala Wi-Fi 6</dd></div><div><dt>Kontrak</dt><dd><span data-uf-field=\"contract\" class=\"\">27 bulan</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "11c74ca9",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM79</strong><small data-uf-field=\"unit\" class=\"\">/bulan</small></p><p><span data-uf-field=\"description\" class=\"\">10 bulan pertama, kemudian RM149/bulan.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\">1 × kamera dalaman AI disertakan percuma</span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "53b0010c",
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">Aktifkan JavaScript untuk membandingkan tawaran bagi pelan ini.</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "html",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "4f0bf1e8",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "180253c0",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-1000",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "5cc5d773",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "42a89d3b",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">PERCUMA 6 BULAN</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "74e6a275",
+                              "settings": {
+                                "title": "1Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "44c1d70a",
+                              "settings": {
+                                "editor": "<p>Untuk isi rumah besar yang memerlukan sambungan berprestasi tinggi.</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "66142b18",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Muat Turun</dt><dd>1Gbps</dd></div><div><dt>Muat Naik</dt><dd>500Mbps</dd></div><div><dt>Penghala</dt><dd>Penghala Wi-Fi 7</dd></div><div><dt>Kontrak</dt><dd><span data-uf-field=\"contract\" class=\"\">30 bulan</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1134a517",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM249</strong><small data-uf-field=\"unit\" class=\"\">/bulan</small></p><p><span data-uf-field=\"description\" class=\"\">Termasuk 6 bulan percuma, tertakluk pada terma promosi.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "7d049826",
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">Aktifkan JavaScript untuk membandingkan tawaran bagi pelan ini.</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "html",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "262e8bba",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "5da5acbc",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-2000",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "62c711c9",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "497c6228",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">Fibre rumah</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "42ee97",
+                              "settings": {
+                                "title": "2Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "134a854f",
+                              "settings": {
+                                "editor": "<p>Untuk isi rumah yang menggunakan beberapa peranti berkeperluan lebar jalur tinggi.</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "385f7af8",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>Muat Turun</dt><dd>2Gbps</dd></div><div><dt>Muat Naik</dt><dd>1Gbps</dd></div><div><dt>Penghala</dt><dd>Penghala Wi-Fi 7</dd></div><div><dt>Kontrak</dt><dd><span data-uf-field=\"contract\" class=\"\">24 bulan</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1935b76f",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM319</strong><small data-uf-field=\"unit\" class=\"\">/bulan</small></p><p><span data-uf-field=\"description\" class=\"\">Yuran bulanan pelan.</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1672556e",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "68e813f7",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-benefits-bar",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "209484dd",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-four",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "539f055a",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "1500a234",
+                      "settings": {
+                        "image": {
+                          "id": 6993,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-truck-blue-2.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6681a9dc",
+                      "settings": {
+                        "editor": "<p><strong>Pemasangan Percuma</strong>Pemasangan standard</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "1c6a6c75",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "76dc2ef4",
+                      "settings": {
+                        "image": {
+                          "id": 6994,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-router-blue-2.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "4837f0d3",
+                      "settings": {
+                        "editor": "<p><strong>Penghala Wi-Fi</strong>Termasuk dalam pelan</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "494ba960",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "4dafd4e8",
+                      "settings": {
+                        "image": {
+                          "id": 6995,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-infinity-blue-2.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "78bfb7b",
+                      "settings": {
+                        "editor": "<p><strong>Internet Tanpa Had</strong>Tiada kuota data</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "63cc08b",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "8203663",
+                      "settings": {
+                        "image": {
+                          "id": 6996,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-headset-blue-3.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "127e723a",
+                      "settings": {
+                        "editor": "<p><strong>Sokongan Tempatan</strong>Bantuan mesra</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "561fa838",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-netflix-packages",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "7154a583",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "e976833",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-netflix-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "577f7eba",
+                      "settings": {
+                        "editor": "<p>Fibre + Netflix</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "2c2a1afa",
+                      "settings": {
+                        "title": "Unifi Fibre dengan Netflix",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "29504b9e",
+                      "settings": {
+                        "editor": "<p>Nikmati filem, rancangan TV dan permainan mudah alih tanpa had serta tanpa iklan dengan pakej fibre dan Netflix.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "16fa2b1b",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-netflix-list",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "4498d7f4",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "258d9da2",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "985c6c3",
+                              "settings": {
+                                "title": "100Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "5ab1aefa",
+                              "settings": {
+                                "editor": "<p>Muat naik 50Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "48e5dea4",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Basic</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "11fa0e47",
+                          "settings": {
+                            "editor": "<p>Muat turun dan tonton HD pada 1 peranti serasi sahaja.</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "438bfed",
+                          "settings": {
+                            "editor": "<p><del>Harga runcit RM128.90 /bulan</del></p><p class=\"uf-price\"><strong>RM118.90</strong><small>/bulan</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "3402a0aa",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "b629d38",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "101a0b",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "5ead4219",
+                              "settings": {
+                                "title": "300Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "73a66f6a",
+                              "settings": {
+                                "editor": "<p>Muat naik 50Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "1cb945e9",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Basic</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "4740b303",
+                          "settings": {
+                            "editor": "<p>Muat turun dan tonton HD pada 1 peranti serasi sahaja.</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6bdd238",
+                          "settings": {
+                            "editor": "<p><del>Harga runcit RM168.90 /bulan</del></p><p class=\"uf-price\"><strong>RM132</strong><small>/bulan</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "3e8272d6",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "212f3630",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "1a4c959",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "3aa00287",
+                              "settings": {
+                                "title": "500Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "29ce87ce",
+                              "settings": {
+                                "editor": "<p>Muat naik 100Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "51fa909e",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1c087ec3",
+                          "settings": {
+                            "editor": "<p>Muat turun dan tonton Full HD pada 2 peranti serasi serentak.</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1d11d2f8",
+                          "settings": {
+                            "editor": "<p><del>Harga runcit RM208.90 /bulan</del></p><p class=\"uf-price\"><strong>RM203.90</strong><small>/bulan</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "5db14c5b",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "3f25f3f7",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "424a1e8c",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "727af090",
+                              "settings": {
+                                "title": "1Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "35c683ad",
+                              "settings": {
+                                "editor": "<p>Muat naik 500Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "5765f34f",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "20469d15",
+                          "settings": {
+                            "editor": "<p>Muat turun dan tonton Full HD pada 2 peranti serasi serentak.</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "335e1f58",
+                          "settings": {
+                            "editor": "<p><del>Harga runcit RM338.90 /bulan</del></p><p class=\"uf-price\"><strong>RM293.90</strong><small>/bulan</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "2b5f9c25",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "79b0a7f0",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "792d4b7f",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "43299369",
+                              "settings": {
+                                "title": "2Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "32c1284d",
+                              "settings": {
+                                "editor": "<p>Muat naik 1Gbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "7bb3a7cf",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 Combo Box</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6c4871b2",
+                          "settings": {
+                            "editor": "<p>Muat turun dan tonton Full HD pada 2 peranti serasi serentak.</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "68e508a4",
+                          "settings": {
+                            "editor": "<p><del>Harga runcit RM368.90 /bulan</del></p><p class=\"uf-price\"><strong>RM363.90</strong><small>/bulan</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "3436727f",
+                          "settings": {
+                            "text": "Mohon Sekarang",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "4aba5294",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-lifestyle",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "5dc6c4a5",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "25d94c0",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "7118edf0",
+                      "settings": {
+                        "title": "Nikmati Setiap Detik <span class=\"uf-accent\">di Rumah</span>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "69757839",
+                      "settings": {
+                        "editor": "<p>Nikmati internet fibre yang dipercayai untuk aktiviti kegemaran anda.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "43afdb3f",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-four",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "78156b5",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "4c825225",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "6fb4f730",
+                              "settings": {
+                                "image": {
+                                  "id": 6997,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/entertainment-streaming-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-entertainment-streaming",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "189f5eec",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"Sebuah keluarga menonton rancangan penstriman di televisyen\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "18bb3812",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "7f8eabb3",
+                              "settings": {
+                                "image": {
+                                  "id": 6998,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-tv-orange-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "6da5fb4a",
+                              "settings": {
+                                "title": "Hiburan &amp; Penstriman",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1d9e8c9f",
+                              "settings": {
+                                "editor": "<p>Nikmati filem dan rancangan kegemaran anda.</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "796eaa80",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "6c6788b9",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "4d2fc37d",
+                              "settings": {
+                                "image": {
+                                  "id": 6999,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/online-gaming-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-online-gaming",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "38c07f71",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"Seorang pemain memakai set kepala sambil bermain pada komputer meja\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "155dcc43",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "3db8d387",
+                              "settings": {
+                                "image": {
+                                  "id": 7000,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-gaming-orange-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1c371210",
+                              "settings": {
+                                "title": "Permainan Dalam Talian",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "770049f5",
+                              "settings": {
+                                "editor": "<p>Kekal terhubung ketika bermain permainan kegemaran anda.</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "71b0311d",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "65f4d606",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "a6f1c1e",
+                              "settings": {
+                                "image": {
+                                  "id": 7001,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/work-study-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-work-study",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "2ace1789",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"Seorang wanita bekerja dari rumah menggunakan komputer riba\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "3330db40",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "44ab9b82",
+                              "settings": {
+                                "image": {
+                                  "id": 7002,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-laptop-orange-3.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "358ddf49",
+                              "settings": {
+                                "title": "Kerja &amp; Belajar dari Rumah",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "cc5d0b3",
+                              "settings": {
+                                "editor": "<p>Kekal terhubung dan produktif.</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "1a766421",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "258a31d5",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "309ed83b",
+                              "settings": {
+                                "image": {
+                                  "id": 7003,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/connected-family-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-connected-family",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "4310c9b8",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"Sebuah keluarga menggunakan telefon dan tablet bersama-sama di rumah\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "1df1d3f",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "53235339",
+                              "settings": {
+                                "image": {
+                                  "id": 7004,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-orange-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "437f7844",
+                              "settings": {
+                                "title": "Hubungkan Seluruh Keluarga",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "71ed299a",
+                              "settings": {
+                                "editor": "<p>Internet untuk seisi rumah.</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "1ad6c1cf",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-why-choose-us",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "1166af80",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-split",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "6dcae47f",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-photo-alt",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "46bdd37a",
+                      "settings": {
+                        "image": {
+                          "id": 7005,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/customer-support-2.webp"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-photo uf-photo-customer-support",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1ab0d88b",
+                      "settings": {
+                        "editor": "<p><span data-uf-alt=\"Wakil khidmat pelanggan memakai set kepala\" aria-hidden=\"true\"></span></p>",
+                        "_css_classes": "uf-alt-widget",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "3e0cc001",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "120b473e",
+                      "settings": {
+                        "editor": "<p>Rakan fibre anda yang dipercayai</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "108bce09",
+                      "settings": {
+                        "title": "Lebih daripada Sekadar Pelan Internet",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "132d3c1e",
+                      "settings": {
+                        "editor": "<p>Kami sedia membantu anda memilih pelan fibre yang sesuai untuk rumah anda.</p>",
+                        "_css_classes": "uf-lede",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3f82a6f9",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-why-list",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "7cd2d808",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "5ff7b05a",
+                              "settings": {
+                                "image": {
+                                  "id": 7006,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-shield-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "30c77e7",
+                              "settings": {
+                                "editor": "<p><strong>Penjual Sah Unifi</strong><span>Pelan rasmi dengan bantuan permohonan.</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "1e61f329",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "40e8c78c",
+                              "settings": {
+                                "image": {
+                                  "id": 7007,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-gift-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "2f519ed2",
+                              "settings": {
+                                "editor": "<p><strong>Promosi Tersedia</strong><span>Terokai penjimatan dan tawaran peranti yang tersedia.</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "74934128",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "797a1df0",
+                              "settings": {
+                                "image": {
+                                  "id": 7008,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-users-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "78970b9",
+                              "settings": {
+                                "editor": "<p><strong>Khidmat Nasihat Mesra</strong><span>Cari pelan yang sesuai untuk rumah anda.</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "734696e8",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "6dabb7bd",
+                              "settings": {
+                                "image": {
+                                  "id": 7009,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-headset-blue-4.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1491404c",
+                              "settings": {
+                                "editor": "<p><strong>Bantuan Selepas Jualan</strong><span>Dapatkan bantuan untuk permohonan dan pengaktifan.</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "100b09cd",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-application-process",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "7929d718",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "30fb0cb",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "3632b9a8",
+                      "settings": {
+                        "title": "Mula Berhubung dalam <span class=\"uf-accent\">4 Langkah Mudah</span>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "331fa10f",
+                      "settings": {
+                        "editor": "<p>Mudah untuk memohon Unifi Fibre.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "1fa7961f",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-four uf-steps",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "75fdd5ba",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "6c672e74",
+                          "settings": {
+                            "image": {
+                              "id": 7010,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-location-blue-4.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "79ccf1b9",
+                          "settings": {
+                            "title": "Semak Liputan",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "4dc4ca6c",
+                          "settings": {
+                            "editor": "<p>Semak ketersediaan fibre di alamat anda.</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "49745aec",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "6b4e8f71",
+                          "settings": {
+                            "image": {
+                              "id": 7011,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-clipboard-blue-2.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "484c89e0",
+                          "settings": {
+                            "title": "Pilih Pelan Anda",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "332a577e",
+                          "settings": {
+                            "editor": "<p>Pilih pelan anda dan mohon dalam talian.</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "3af52fde",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "7b0de4dd",
+                          "settings": {
+                            "image": {
+                              "id": 7012,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-calendar-blue-2.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "4364bc71",
+                          "settings": {
+                            "title": "Pemasangan",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "31c6ede5",
+                          "settings": {
+                            "editor": "<p>Pasukan kami akan membantu menguruskan pemasangan.</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "1bb17d26",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "61e1a816",
+                          "settings": {
+                            "image": {
+                              "id": 7013,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-blue-4.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "199fd02e",
+                          "settings": {
+                            "title": "Mula Berhubung",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6243afc9",
+                          "settings": {
+                            "editor": "<p>Nikmati sambungan Unifi Fibre di rumah.</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "912f342",
+                  "settings": {
+                    "text": "Mohon Dalam Talian",
+                    "link": {
+                      "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_css_classes": "uf-btn uf-center",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "53130ca7",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-faq",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "76d5675a",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "3e0d8528",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "30942b7e",
+                      "settings": {
+                        "title": "Soalan Lazim",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "7dd36b3f",
+                      "settings": {
+                        "editor": "<p>Perkara yang perlu anda tahu sebelum memohon.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "6848fae2",
+                  "settings": {
+                    "tabs": [
+                      {
+                        "_id": "5f48828",
+                        "tab_title": "Adakah Unifi Fibre tersedia di alamat saya?",
+                        "tab_content": "<p>Layari <a href=\"https://unifi-fibre.co/semak-liputan-unifi-fibre/\">halaman semakan liputan</a> dan berikan alamat pemasangan anda supaya pasukan kami dapat menyemak ketersediaan fibre.</p>"
+                      },
+                      {
+                        "_id": "9bcff62",
+                        "tab_title": "Bagaimanakah promosi PERCUMA 6 BULAN berfungsi?",
+                        "tab_content": "<p>Tawaran ini memberikan enam bulan percuma untuk pelan terpilih. Tempoh kontrak berbeza mengikut pakej. Semak kelayakan dan bila tempoh percuma bermula dengan pasukan jualan.</p>"
+                      },
+                      {
+                        "_id": "8e31d35",
+                        "tab_title": "Berapakah tempoh kontrak?",
+                        "tab_content": "<p>Tempohnya bergantung pada pelan dan tawaran. Pilihan fibre rumah yang dipaparkan mempunyai kontrak selama 24, 27, 30 atau 36 bulan. Semak tempoh kontrak bagi pilihan anda.</p>"
+                      },
+                      {
+                        "_id": "efc7942",
+                        "tab_title": "Adakah penghala Wi-Fi disertakan?",
+                        "tab_content": "<p>Ya. Pelan fibre rumah di atas disertakan dengan penghala Wi-Fi. Semak penghala yang disenaraikan untuk pelan anda dan sahkan modelnya dengan pasukan jualan.</p>"
+                      },
+                      {
+                        "_id": "17f3fd0",
+                        "tab_title": "Adakah pemasangan dikenakan caj?",
+                        "tab_content": "<p>Pemasangan standard adalah percuma dan meliputi sehingga 50 meter kabel fibre dalaman. Pendawaian tersembunyi, di siling atau mengikut keperluan khas mungkin dikenakan caj berasingan oleh kontraktor.</p>"
+                      },
+                      {
+                        "_id": "a82ed51",
+                        "tab_title": "Berapa lama proses pemasangan?",
+                        "tab_content": "<p>Urusan pemasangan bergantung pada alamat dan kekosongan janji temu. Minta pasukan jualan mengesahkan anggaran masa bagi permohonan anda.</p>"
+                      },
+                      {
+                        "_id": "45dcfe2",
+                        "tab_title": "Bolehkah saya menaik taraf pelan kemudian?",
+                        "tab_content": "<p>Minta pasukan jualan menyemak pilihan naik taraf di alamat anda dan mengesahkan sebarang perubahan pada kontrak atau promosi sebelum anda bertukar pelan.</p>"
+                      },
+                      {
+                        "_id": "73e129c",
+                        "tab_title": "Bagaimanakah cara memohon Unifi Fibre?",
+                        "tab_content": "<p>Pilih pelan dan isi <a href=\"https://unifi-fibre.co/ms/memohon-unifi-rumah/\">borang permohonan dalam talian</a>. Sahkan promosi anda dengan pasukan jualan semasa membuat permohonan.</p>"
+                      }
+                    ],
+                    "title_html_tag": "h3",
+                    "_css_classes": "uf-faq-list",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "accordion",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "465da518",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-final-cta",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "6212f2e0",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-split",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "500cbc03",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "6a35d3b6",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-photo-alt",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "52b7a1a8",
+                          "settings": {
+                            "image": {
+                              "id": 7014,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/router-promo-2.webp"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-photo uf-photo-router-promo",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1e8d3208",
+                          "settings": {
+                            "editor": "<p><span data-uf-alt=\"Ilustrasi penghala Wi-Fi putih dengan empat antena tegak\" aria-hidden=\"true\"></span></p>",
+                            "_css_classes": "uf-alt-widget",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "478992ba",
+                      "settings": {
+                        "editor": "<p>Gambar penghala untuk tujuan ilustrasi.</p>",
+                        "_css_classes": "uf-image-note",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "7392954a",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "470b7ce2",
+                      "settings": {
+                        "title": "Inginkan Internet Rumah yang Lebih Pantas?",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1556bd8",
+                      "settings": {
+                        "editor": "<p>Semak liputan dan temui pelan Unifi Fibre yang sesuai untuk rumah anda.</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "27077f05",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-actions",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "5824378b",
+                          "settings": {
+                            "text": "Semak Liputan",
+                            "link": {
+                              "url": "https://unifi-fibre.co/semak-liputan-unifi-fibre/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-orange",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "27f276bc",
+                          "settings": {
+                            "text": "Mohon Dalam Talian",
+                            "link": {
+                              "url": "https://unifi-fibre.co/ms/memohon-unifi-rumah/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "5f2b22d8",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-home-terms",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "712c346c",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-stack",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "5778359d",
+                  "settings": {
+                    "title": "Terma dan Syarat",
+                    "eael_vto_writing_gradient_color_repeater": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                },
+                {
+                  "id": "6638ec3b",
+                  "settings": {
+                    "editor": "<ul>\n    <li>Harga yang dipaparkan tidak termasuk cukai perkhidmatan 6%.</li>\n    <li>Pemasangan standard percuma meliputi sehingga 50 meter kabel fibre dalaman. Kontraktor luar boleh mengenakan caj bagi pendawaian tersembunyi, di siling atau mengikut keperluan khas.</li>\n    <li>Pendaftaran baharu Unifi Home memerlukan bayaran pendahuluan RM100 dalam tempoh 10 hari selepas pemasangan selesai.</li>\n    <li>Tempoh kontrak berbeza mengikut pelan dan promosi. Sahkan tawaran pilihan dan kelayakan anda dengan pasukan jualan sebelum memohon.</li>\n    <li>Rujuk <a href=\"https://unifi-fibre.co/terms-conditions/\">Terma dan Syarat</a> untuk maklumat lanjut.</li>\n  </ul>",
+                    "eael_vto_writing_gradient_color_repeater": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "42cf4e0c",
+              "settings": {
+                "html": "<style>\n/* Homepage only. Import as written so the root selector applies to the root itself.\n   The selectors support standalone markup and Elementor full-width flex containers. */\n.uf-home-v3 {\n  --uf-blue: #2400df;\n  --uf-orange: #ff6600;\n  --uf-orange-text: #c14900;\n  --uf-navy: #100b36;\n  --uf-ink: #333333;\n  --uf-muted: #5c586a;\n  --uf-lavender: #f5f2ff;\n  --uf-white: #fff;\n  --uf-warm: #faf8f5;\n  --uf-border: #e8e5f0;\n  --uf-gap: 24px;\n  --uf-gutter: 32px;\n  --uf-section-y: 80px;\n  --uf-radius: 16px;\n  --uf-shadow: 0 12px 32px #100b360b;\n  --uf-heading: Poppins, 'Trebuchet MS', system-ui, sans-serif;\n  display: block;\n  margin: 0;\n  width: 100%;\n  max-width: none;\n  padding: 0;\n  gap: 0;\n  color: var(--uf-ink);\n  background: white;\n  font: 400 1rem/1.55 Inter, system-ui, sans-serif;\n  text-align: left;\n  isolation: isolate;\n}\n.uf-home-v3 *, .uf-home-v3 *::before, .uf-home-v3 *::after { box-sizing: border-box; }\n.uf-home-v3 :where(.e-con, .elementor-widget, .elementor-widget-container) { min-width: 0; }\n.uf-home-v3 :where(.e-con) { padding: 0; --padding-inline-start: 0px; --padding-inline-end: 0px; --padding-block-start: 0px; --padding-block-end: 0px; }\n.uf-home-v3 :where(.elementor-widget) { width: auto; margin: 0; --kit-widget-spacing: 0px; }\n.uf-home-v3 :where(.elementor-widget-text-editor, .elementor-widget-heading) { align-self: stretch; }\n.uf-home-v3 :is(h1,h2,h3,h4,p,ul,ol,dl,dd) { margin: 0; }\n.uf-home-v3 :is(h1,h2,h3,h4,.uf-price) { font-family: var(--uf-heading); }\n.uf-home-v3 :is(h1,h2,h3,h4) { color: var(--uf-navy); font-weight: 800; text-wrap: balance; }\n.uf-home-v3 h1 { font-size: clamp(3rem, 3.9vw, 3.5rem); line-height: 1.05; letter-spacing: -.055em; color: var(--uf-blue); }\n.uf-home-v3 h2 { font-size: clamp(2.25rem, 3vw, 2.5rem); line-height: 1.14; letter-spacing: -.04em; }\n.uf-home-v3 h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.025em; }\n.uf-home-v3 .uf-accent { color: var(--uf-orange-text); }\n.uf-home-v3 .uf-section { display: block; padding-block: var(--uf-section-y); width: 100%; }\n.uf-home-v3 .uf-shell { width: min(1280px, calc(100% - var(--uf-gutter) * 2)); max-width: none; margin-inline: auto; }\n.uf-home-v3 .uf-flow { display: grid; gap: var(--uf-gap); }\n.uf-home-v3 .uf-stack { display: grid; gap: 12px; }\n.uf-home-v3 .uf-section-head { text-align: center; max-width: 720px; margin-inline: auto; }\n.uf-home-v3 .uf-section-head p, .uf-home-v3 .uf-lede { color: var(--uf-muted); }\n.uf-home-v3 .uf-eyebrow, .uf-home-v3 .uf-section-head .uf-eyebrow p { color: var(--uf-blue); font-size: .78rem; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }\n.uf-home-v3 .uf-btn :is(a,.elementor-button), .uf-home-v3 a.uf-btn {\n  display: inline-flex;\n  width: fit-content;\n  max-width: 100%;\n  min-height: 46px;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  padding: 10px 17px;\n  border: 1px solid var(--uf-blue);\n  border-radius: 10px;\n  background: var(--uf-blue);\n  color: white;\n  font: 750 .91rem/1.35 Inter, system-ui, sans-serif;\n  text-decoration: none;\n}\n.uf-home-v3 .uf-btn :is(a,.elementor-button):hover, .uf-home-v3 a.uf-btn:hover { background: #1a00a0; color: white; }\n.uf-home-v3 .uf-btn-outline :is(a,.elementor-button), .uf-home-v3 a.uf-btn-outline { background: transparent; color: var(--uf-blue); }\n.uf-home-v3 .uf-btn-white :is(a,.elementor-button), .uf-home-v3 a.uf-btn-white { background: transparent; color: white; border-color: white; }\n.uf-home-v3 .uf-btn-orange :is(a,.elementor-button), .uf-home-v3 a.uf-btn-orange { background: var(--uf-orange); color: #211039; border-color: var(--uf-orange); }\n.uf-home-v3 .uf-btn-orange :is(a,.elementor-button):hover, .uf-home-v3 a.uf-btn-orange:hover { background: #ff8b42; color: #211039; }\n.uf-home-v3 :focus-visible { outline: 3px solid #3e55d7; outline-offset: 3px; }\n.uf-home-v3 .uf-final-cta :focus-visible { outline-color: white; }\n.uf-home-v3 .uf-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }\n.uf-home-v3 .uf-photo img, .uf-home-v3 .uf-photo-wrap img { display: block; width: 100%; height: auto; border-radius: var(--uf-radius); }\n.uf-home-v3 .uf-icon { flex: none; display: grid; place-items: center; width: 43px; height: 43px; border-radius: 50%; background: var(--uf-lavender); }\n.uf-home-v3 .uf-icon img { display: block; width: 23px; height: 23px; object-fit: contain; }\n.uf-home-v3 .uf-sr, .uf-home-v3 .uf-photo-alt [data-uf-alt] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }\n.uf-home-v3 :is(.uf-photo-alt .uf-alt-widget,.uf-runtime) { display: none; }\n\n/* Hero and coverage handoff */\n.uf-home-v3 .uf-hero { background: radial-gradient(ellipse at 92% 25%, #eee8ff, transparent 56%), var(--uf-warm); }\n.uf-home-v3 .uf-hero-layout { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(28px, 4vw, 64px); }\n.uf-home-v3 .uf-hero-copy { gap: 20px; }\n.uf-home-v3 .uf-hero h1 .uf-accent { display: block; }\n.uf-home-v3 .uf-hero .uf-eyebrow p { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #e1d8ff; background: white; border-radius: 100px; padding: 6px 11px; }\n.uf-home-v3 .uf-hero .uf-eyebrow p::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--uf-orange); }\n.uf-home-v3 .uf-hero .uf-lede { max-width: 475px; }\n.uf-home-v3 .uf-hero picture { display: block; border-radius: 24px; }\n.uf-home-v3 .uf-hero .uf-photo-wrap { border-radius: 24px; background: #e9dffd; box-shadow: 0 19px 48px #210c571c; }\n.uf-home-v3 .uf-hero .uf-photo-wrap img { border-radius: inherit; }\n.uf-home-v3 .uf-hero-benefits { display: flex; flex-wrap: wrap; gap: 12px 17px; }\n.uf-home-v3 .uf-benefit { display: flex; min-width: 0; align-items: center; gap: 10px; }\n.uf-home-v3 .uf-hero-benefits .uf-benefit { flex: 0 1 auto; color: var(--uf-navy); font-weight: 700; font-size: .86rem; line-height: 1.25; }\n.uf-home-v3 .uf-hero-benefits .uf-icon { width: 35px; height: 35px; }\n.uf-home-v3 .uf-hero-benefits .uf-icon img { width: 20px; height: 20px; }\n.uf-home-v3 .uf-coverage-bar { padding-block: 20px 0; }\n.uf-home-v3 .uf-coverage-panel { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 16px; background: var(--uf-lavender); border: 1px solid var(--uf-border); padding: 19px 23px; border-radius: var(--uf-radius); box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-coverage-panel .uf-icon { width: 49px; height: 49px; background: white; }\n.uf-home-v3 .uf-coverage-copy { gap: 3px; }\n.uf-home-v3 .uf-coverage-copy h2 { font-size: clamp(1.14rem, 2vw, 1.42rem); letter-spacing: -.02em; text-wrap: initial; }\n.uf-home-v3 .uf-coverage-copy p { font-size: .94rem; color: var(--uf-muted); }\n\n/* The home plans share visible, editable default prices. JS changes their text in place. */\n.uf-home-v3 .uf-home-packages .uf-flow, .uf-home-v3 .uf-lifestyle .uf-flow, .uf-home-v3 .uf-application-process .uf-flow { gap: 35px; }\n.uf-home-v3 .uf-plans { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: stretch; }\n.uf-home-v3 .uf-plan { position: relative; display: flex; flex-direction: column; gap: 14px; background: white; padding: 16px 14px; border: 1px solid var(--uf-border); border-radius: var(--uf-radius); box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-plan-featured { border: 2px solid var(--uf-blue); padding: 15px 13px; background: #fcfaff; }\n.uf-home-v3 .uf-plan-intro { gap: 7px; }\n.uf-home-v3 .uf-plan-intro:not(:has(.uf-plan-label)) { padding-top: 1.55rem; }\n.uf-home-v3 .uf-plan-intro h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); }\n.uf-home-v3 .uf-plan-intro .uf-lede { font-size: .875rem; min-height: 3.9em; }\n.uf-home-v3 .uf-plan-label { color: var(--uf-muted); font-size: .72rem; letter-spacing: .07em; font-weight: 800; text-transform: uppercase; }\n.uf-home-v3 .uf-plan-featured .uf-plan-label { color: var(--uf-blue); }\n.uf-home-v3 .uf-offer-badge { min-height: 38px; display: flex; align-items: start; }\n.uf-home-v3 .uf-offer-badge span { display: inline-block; padding: 5px 8px; border-radius: 6px; background: var(--uf-lavender); color: var(--uf-blue); font-size: .78rem; line-height: 1.35; font-weight: 800; }\n.uf-home-v3 .uf-plan-featured .uf-offer-badge span { background: var(--uf-blue); color: white; }\n.uf-home-v3 .uf-specs { display: grid; gap: 7px; border-top: 1px solid var(--uf-border); border-bottom: 1px solid var(--uf-border); padding-block: 11px; font-size: .81rem; }\n.uf-home-v3 .uf-specs div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 9px; }\n.uf-home-v3 .uf-specs dt { color: var(--uf-muted); }\n.uf-home-v3 .uf-specs dd { text-align: right; color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px; color: var(--uf-navy); }\n.uf-home-v3 .uf-price strong { color: var(--uf-blue); font-size: clamp(1.85rem, 2.5vw, 2.4rem); letter-spacing: -.055em; line-height: 1; }\n.uf-home-v3 .uf-price small { color: var(--uf-muted); font-size: .78rem; }\n.uf-home-v3 .uf-offer-info { min-height: 114px; font-size: .85rem; color: var(--uf-muted); }\n.uf-home-v3 .uf-offer-info .uf-price { margin-bottom: 6px; }\n.uf-home-v3 .uf-offer-device { color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-options fieldset { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 4px; }\n.uf-home-v3 .uf-options legend { padding: 0 0 5px; font-size: .87rem; font-weight: 750; color: var(--uf-navy); }\n.uf-home-v3 .uf-options label { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 6px; border: 1px solid var(--uf-border); border-radius: 8px; background: white; color: var(--uf-navy); cursor: pointer; font-size: .81rem; line-height: 1.2; }\n.uf-home-v3 .uf-options label:has(input:checked) { border-color: var(--uf-blue); background: var(--uf-lavender); color: var(--uf-blue); }\n.uf-home-v3 .uf-options input { width: 16px; height: 16px; margin: 0; flex: none; accent-color: var(--uf-blue); }\n.uf-home-v3 .uf-plan .uf-btn { margin-top: auto; }\n.uf-home-v3 .uf-plan :is(.uf-btn a,a.uf-btn) { width: 100%; }\n.uf-home-v3 .uf-plans-note { margin-top: -15px; max-width: 720px; margin-inline: auto; text-align: center; color: var(--uf-muted); font-size: .9rem; }\n.uf-home-v3 .uf-noscript-note { font-size: .86rem; color: var(--uf-muted); }\n.uf-home-v3 .uf-benefits-bar { background: var(--uf-lavender); padding-block: 27px; }\n.uf-home-v3 .uf-four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--uf-gap); }\n.uf-home-v3 .uf-benefits-bar .uf-benefit { padding-inline-start: 14px; }\n.uf-home-v3 .uf-benefits-bar .uf-benefit + .uf-benefit { border-inline-start: 1px solid #dcd3f7; }\n.uf-home-v3 .uf-benefits-bar .uf-icon { background: white; }\n.uf-home-v3 .uf-benefit-text { line-height: 1.35; }\n.uf-home-v3 .uf-benefit-text strong { display: block; color: var(--uf-navy); }\n.uf-home-v3 .uf-benefit-text span { font-size: .9rem; color: var(--uf-muted); }\n\n/* Netflix comparison rows */\n.uf-home-v3 .uf-netflix-packages { background: #17112c; color: white; }\n.uf-home-v3 .uf-netflix-packages h2, .uf-home-v3 .uf-netflix-packages h3 { color: white; }\n.uf-home-v3 .uf-netflix-packages .uf-flow { gap: 27px; }\n.uf-home-v3 .uf-netflix-head { max-width: 760px; }\n.uf-home-v3 .uf-netflix-head .uf-eyebrow { color: #ff9a9e; }\n.uf-home-v3 .uf-netflix-head p { color: #e2daef; }\n.uf-home-v3 .uf-netflix-list { display: grid; border: 1px solid #4a405e; border-radius: var(--uf-radius); background: #211936; }\n.uf-home-v3 .uf-netflix-row { display: grid; grid-template-columns: .8fr 1.1fr 2fr 1.05fr auto; align-items: center; gap: var(--uf-gap); padding: 19px 21px; }\n.uf-home-v3 .uf-netflix-row + .uf-netflix-row { border-top: 1px solid #4a405e; }\n.uf-home-v3 .uf-netflix-row :is(.uf-netflix-detail,.uf-netflix-tier) { font-size: .9rem; color: #e2daef; }\n.uf-home-v3 .uf-netflix-tier strong { display: block; color: white; }\n.uf-home-v3 .uf-netflix-row .uf-price :is(strong,small) { color: white; }\n.uf-home-v3 .uf-netflix-row .uf-price strong { font-size: 1.55rem; }\n.uf-home-v3 .uf-netflix-row del { font-size: .77rem; color: #d0c5df; }\n\n/* Lifestyle and support use different compositions. */\n.uf-home-v3 .uf-life-card { display: grid; align-content: start; gap: 0; background: white; border: 1px solid var(--uf-border); border-radius: var(--uf-radius); overflow: hidden; box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-life-card .uf-photo img { border-radius: 0; aspect-ratio: 3/2; object-fit: cover; }\n.uf-home-v3 .uf-life-copy { padding: 16px; gap: 9px; }\n.uf-home-v3 .uf-life-copy .uf-icon { background: #fff1e8; }\n.uf-home-v3 .uf-life-copy p { color: var(--uf-muted); font-size: .92rem; }\n.uf-home-v3 .uf-why-choose-us { background: var(--uf-lavender); }\n.uf-home-v3 .uf-split { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; gap: clamp(26px, 5vw, 70px); }\n.uf-home-v3 .uf-why-choose-us .uf-photo img { box-shadow: 0 16px 40px #21124a19; }\n.uf-home-v3 .uf-why-list { display: grid; }\n.uf-home-v3 .uf-why-list .uf-benefit { padding-block: 12px; border-bottom: 1px solid #e2dbf6; }\n.uf-home-v3 .uf-why-list .uf-benefit:last-child { border: 0; }\n.uf-home-v3 .uf-why-list .uf-icon { background: white; }\n\n/* Process, questions, closing CTA and legal */\n.uf-home-v3 .uf-steps { align-items: stretch; }\n.uf-home-v3 .uf-step { position: relative; gap: 8px; text-align: center; align-content: start; }\n.uf-home-v3 .uf-step .uf-icon { margin: 0 auto 7px; width: 67px; height: 67px; }\n.uf-home-v3 .uf-step .uf-icon img { width: 32px; height: 32px; }\n.uf-home-v3 .uf-step p { color: var(--uf-muted); font-size: .94rem; }\n.uf-home-v3 .uf-step:not(:last-child)::after { content: ''; position: absolute; pointer-events: none; top: 33px; height: 1px; width: calc(100% - 66px); left: calc(50% + 45px); background: #ded5ff; }\n.uf-home-v3 .uf-center { justify-self: center; text-align: center; }\n.uf-home-v3 .uf-faq { background: var(--uf-warm); }\n.uf-home-v3 .uf-faq-list { width: 100%; max-width: 1000px; margin-inline: auto; display: grid; gap: 9px; }\n.uf-home-v3 .uf-faq-list :is(details,.elementor-accordion-item) { background: white; border: 1px solid var(--uf-border); border-radius: 12px; }\n.uf-home-v3 .uf-faq-list :is(summary,.elementor-tab-title) { min-height: 53px; padding: 14px 18px; cursor: pointer; color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-faq-list summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; list-style: none; }\n.uf-home-v3 .uf-faq-list summary::-webkit-details-marker { display: none; }\n.uf-home-v3 .uf-faq-list summary::after { content: '+'; color: var(--uf-blue); font-size: 1.25rem; line-height: 1; }\n.uf-home-v3 .uf-faq-list details[open] > summary::after { content: '−'; }\n.uf-home-v3 .uf-faq-list :is(.uf-answer,.elementor-tab-content) { padding: 0 18px 15px; color: var(--uf-muted); }\n.uf-home-v3 .uf-faq-list .elementor-accordion-item + .elementor-accordion-item { border-top: 1px solid var(--uf-border); margin-top: 9px; }\n.uf-home-v3 .uf-final-cta { color: white; background: linear-gradient(105deg, #190a94, #2400df); }\n.uf-home-v3 .uf-final-cta h2 { color: white; }\n.uf-home-v3 .uf-final-cta .uf-split { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }\n.uf-home-v3 .uf-final-cta .uf-photo img { max-width: 470px; }\n.uf-home-v3 .uf-final-cta p { color: #f0ebff; }\n.uf-home-v3 .uf-image-note { color: #f0ebff; margin-top: 8px; font-size: .8rem; }\n.uf-home-v3 .uf-home-terms { background: white; padding-block: 40px; }\n.uf-home-v3 .uf-home-terms h2 { font-size: 1.42rem; }\n.uf-home-v3 .uf-home-terms ul { padding-left: 1.25em; }\n.uf-home-v3 .uf-home-terms li + li { margin-top: 5px; }\n.uf-home-v3 .uf-home-terms :is(p,li) { color: var(--uf-muted); font-size: .9rem; }\n.uf-home-v3 :is(.uf-answer,.uf-home-terms) a { color: var(--uf-blue); text-decoration: underline; text-underline-offset: .18em; }\n\n@media (max-width: 1160px) {\n  .uf-home-v3 .uf-plans { grid-template-columns: repeat(6, minmax(0,1fr)); }\n  .uf-home-v3 .uf-plan { grid-column: span 2; }\n  .uf-home-v3 .uf-plan:nth-child(4) { grid-column: 2 / span 2; }\n  .uf-home-v3 .uf-plan:nth-child(5) { grid-column: 4 / span 2; }\n}\n@media (max-width: 1024px) {\n  .uf-home-v3 { --uf-section-y: 60px; --uf-gutter: 24px; --uf-gap: 20px; }\n  .uf-home-v3 h1 { font-size: clamp(2.375rem, 4.5vw, 2.75rem); }\n  .uf-home-v3 h2 { font-size: 2rem; }\n  .uf-home-v3 .uf-netflix-row { gap: 13px; padding-inline: 14px; }\n  .uf-home-v3 .uf-lifestyle .uf-four { grid-template-columns: repeat(2,minmax(0,1fr)); }\n  .uf-home-v3 .uf-benefits-bar .uf-four { gap: 8px; }\n  .uf-home-v3 .uf-hero .uf-btn a { padding-inline: 12px; font-size: .85rem; }\n  .uf-home-v3 .uf-hero-benefits { gap: 9px; }\n  .uf-home-v3 .uf-hero-benefits .uf-benefit { gap: 6px; }\n}\n@media (max-width: 767px) {\n  .uf-home-v3 { --uf-section-y: 40px; --uf-gutter: 20px; --uf-gap: 16px; --uf-radius: 12px; }\n  .uf-home-v3 h1 { font-size: clamp(1.875rem, 8vw, 2.25rem); }\n  .uf-home-v3 h2 { font-size: 1.75rem; }\n  .uf-home-v3 .uf-hero-layout, .uf-home-v3 .uf-split, .uf-home-v3 .uf-final-cta .uf-split { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-hero-copy { gap: 15px; }\n  .uf-home-v3 .uf-hero .uf-btn a { padding-inline: 15px; }\n  .uf-home-v3 .uf-hero :is(.uf-photo-wrap,picture) { border-radius: 16px; }\n  .uf-home-v3 .uf-coverage-panel { grid-template-columns: auto minmax(0,1fr); padding: 14px; }\n  .uf-home-v3 .uf-coverage-panel .uf-btn { grid-column: 1 / -1; width: 100%; }\n  .uf-home-v3 .uf-coverage-panel .uf-btn a { width: 100%; }\n  .uf-home-v3 .uf-plans { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-plan:nth-child(n) { grid-column: auto; padding: 17px; }\n  .uf-home-v3 .uf-plan-intro:not(:has(.uf-plan-label)) { padding-top: 0; }\n  .uf-home-v3 .uf-plan-intro .uf-lede, .uf-home-v3 .uf-offer-badge, .uf-home-v3 .uf-offer-info { min-height: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-four { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 10px; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit { padding-inline: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit + .uf-benefit { border: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-icon { width: 32px; height: 32px; }\n  .uf-home-v3 .uf-benefits-bar .uf-icon img { width: 19px; height: 19px; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit-text { font-size: .86rem; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit-text span { font-size: .8rem; }\n  .uf-home-v3 .uf-netflix-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; padding: 16px; }\n  .uf-home-v3 .uf-netflix-detail { grid-column: 1 / -1; }\n  .uf-home-v3 .uf-netflix-row .uf-btn { justify-self: end; }\n  .uf-home-v3 .uf-steps { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px 15px; }\n  .uf-home-v3 .uf-step:not(:last-child)::after { display: none; }\n  .uf-home-v3 .uf-final-cta .uf-actions { display: grid; }\n  .uf-home-v3 .uf-final-cta .uf-actions .uf-btn, .uf-home-v3 .uf-final-cta .uf-actions .uf-btn a { width: 100%; }\n}\n@media (max-width: 479px) {\n  .uf-home-v3 .uf-lifestyle .uf-four { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-hero-benefits { column-gap: 9px; }\n  .uf-home-v3 .uf-hero-benefits .uf-benefit { gap: 5px; font-size: .755rem; }\n  .uf-home-v3 .uf-hero-benefits .uf-icon { width: 27px; height: 27px; }\n  .uf-home-v3 .uf-hero-benefits .uf-icon img { width: 16px; height: 16px; }\n}\n\n@media (min-width: 768px) and (max-width: 840px) {\n  .uf-home-v3 .uf-netflix-row { grid-template-columns: minmax(92px,.8fr) minmax(115px,1.1fr) minmax(130px,2fr) minmax(120px,1.05fr) auto; column-gap: 10px; }\n}\n</style>\n<script>\n/* Package amounts are in MYR. Each entry represents one mutually exclusive offer.\n   All home plan prices are supplied reference data pending owner approval. */\n(() => {\n  'use strict';\n\n  const packages = {\n    '100': {\n      speed: '100Mbps', upload: '50Mbps', router: 'Penghala Wi-Fi 6',\n      description: 'Untuk isi rumah kecil, pangsapuri dan penggunaan internet harian.',\n      offers: [{ id: 'free', fee: 89, freeMonths: 6, contract: 27 }],\n    },\n    '300': {\n      speed: '300Mbps', upload: '50Mbps', router: 'Penghala Wi-Fi 6', tier: 'Pilihan Berbaloi',\n      description: 'Untuk keluarga, pejabat di rumah dan hiburan harian.',\n      offers: [\n        { id: 'camera', fee: 59, introMonths: 10, regularFee: 129, device: '1 × kamera dalaman AI', contract: 27 },\n        { id: 'free', fee: 129, freeMonths: 6, contract: 30 },\n        { id: 'tv43', fee: 129, addOn: 20, device: 'Smart TV 43 inci', contract: 36 },\n      ],\n    },\n    '500': {\n      speed: '500Mbps', upload: '100Mbps', router: 'Penghala Wi-Fi 6', tier: 'Kelajuan Lebih Tinggi',\n      description: 'Untuk penstriman, permainan dan penggunaan beberapa peranti serentak.',\n      offers: [\n        { id: 'camera', fee: 79, introMonths: 10, regularFee: 149, device: '1 × kamera dalaman AI', contract: 27 },\n        { id: 'free', fee: 149, freeMonths: 6, contract: 30 },\n        { id: 'tv55', fee: 149, addOn: 20, device: 'Smart TV 55 inci', contract: 36 },\n        { id: 'tv65', fee: 149, addOn: 40, device: 'Smart TV 65 inci', contract: 36 },\n      ],\n    },\n    '1000': {\n      speed: '1Gbps', upload: '500Mbps', router: 'Penghala Wi-Fi 7',\n      description: 'Untuk isi rumah besar yang memerlukan sambungan berprestasi tinggi.',\n      // Non-selectable reference. Availability needs owner confirmation.\n      regularReference: { fee: 249, contract: 24 },\n      offers: [\n        { id: 'free', fee: 249, freeMonths: 6, contract: 30 },\n        { id: 'tv65', fee: 249, addOn: 20, device: 'Smart TV 65 inci', contract: 36 },\n        { id: 'tv75', fee: 249, addOn: 40, device: 'Smart TV 75 inci', contract: 36 },\n      ],\n    },\n    '2000': {\n      speed: '2Gbps', upload: '1Gbps', router: 'Penghala Wi-Fi 7',\n      description: 'Untuk isi rumah yang menggunakan beberapa peranti berkeperluan lebar jalur tinggi.',\n      offers: [{ id: 'standard', fee: 319, contract: 24 }],\n    },\n  };\n\n  function displayOffer(offer) {\n    const { fee, freeMonths, introMonths, regularFee, addOn, device, contract } = offer;\n    const total = fee + (addOn || 0);\n    let badge = 'Fibre rumah';\n    let description = 'Yuran bulanan pelan.';\n    let option = badge;\n    if (introMonths) {\n      badge = `RM${fee}/bulan + kamera dalaman AI percuma`;\n      description = `${introMonths} bulan pertama, kemudian RM${regularFee}/bulan.`;\n      option = 'Harga promosi + kamera percuma';\n    } else if (freeMonths) {\n      badge = `PERCUMA ${freeMonths} BULAN`;\n      description = `Termasuk ${freeMonths} bulan percuma, tertakluk pada terma promosi.`;\n      option = badge;\n    } else if (addOn) {\n      badge = 'Pakej Smart TV';\n      description = `Pelan fibre RM${fee}/bulan + tambahan TV RM${addOn}/bulan.`;\n      option = device;\n    }\n    return {\n      badge, description, option,\n      price: `RM${total}`,\n      unit: addOn ? '/bulan (jumlah)' : '/bulan',\n      contract: `${contract} bulan`,\n      device: device ? (introMonths ? `${device} disertakan percuma` : device) : '',\n    };\n  }\n\n  // The build uses the same formatter to seed editable, static Elementor defaults.\n  if (typeof module === 'object' && module.exports) {\n    module.exports = { packages, displayOffer };\n  }\n  if (typeof document === 'undefined') return;\n\n  function start() {\n    let instance = 0;\n    document.querySelectorAll('.uf-home-v3').forEach((root) => {\n      // Elementor's URL-only media control can omit the alt on remote images.\n      root.querySelectorAll('[class*=\"uf-photo-\"]').forEach((widget) => {\n        const context = widget.closest('.uf-photo-alt');\n        const image = widget.querySelector('img');\n        const alt = context?.querySelector('[data-uf-alt]')?.getAttribute('data-uf-alt');\n        if (image && alt) image.alt = alt;\n      });\n\n      for (const [key, item] of Object.entries(packages)) {\n        root.querySelectorAll(`.uf-plan-${key}`).forEach((card) => {\n          const controls = card.querySelector('.uf-options');\n          const status = card.querySelector('.uf-promo-status');\n          if (!controls || !status || controls.dataset.ready) return;\n          controls.dataset.ready = 'true';\n          if (item.offers.length === 1) return;\n\n          const group = document.createElement('fieldset');\n          const legend = document.createElement('legend');\n          const name = `uf-offer-${key}-${++instance}`;\n          legend.textContent = 'Pilih Tawaran Anda';\n          group.append(legend);\n\n          function show(offer) {\n            const view = displayOffer(offer);\n            for (const field of ['badge', 'price', 'unit', 'description', 'contract', 'device']) {\n              const element = card.querySelector(`[data-uf-field=\"${field}\"]`);\n              if (element) element.textContent = view[field];\n            }\n            status.textContent = `${view.badge}. ${view.price}${view.unit}. ${view.description} Kontrak ${view.contract}. ${view.device}`;\n          }\n\n          item.offers.forEach((offer, index) => {\n            const label = document.createElement('label');\n            const input = document.createElement('input');\n            input.type = 'radio';\n            input.name = name;\n            input.value = offer.id;\n            input.checked = index === 0;\n            input.addEventListener('change', () => { if (input.checked) show(offer); });\n            label.append(input, document.createTextNode(displayOffer(offer).option));\n            group.append(label);\n          });\n          controls.replaceChildren(group);\n        });\n      }\n    });\n  }\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', start, { once: true });\n  } else {\n    start();\n  }\n})();\n\n</script>",
+                "_css_classes": "uf-runtime",
+                "eael_cl_logics": []
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "html",
+              "elType": "widget"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        }
+      ],
+      "isInner": false,
+      "elType": "container"
+    }
+  ],
+  "page_settings": {
+    "eael_ext_toc_title": "Table of Contents",
+    "eael_custom_cursor_svg_code": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" version=\"1.0\" id=\"Layer_1\" width=\"100\" height=\"100\" viewBox=\"0 0 64 64\" enable-background=\"new 0 0 64 64\" xml:space=\"preserve\"><g><path fill=\"#F76D57\" d=\"M32,52.789l-12-18C18.5,32,16,28.031,16,24c0-8.836,7.164-16,16-16s16,7.164,16,16   c0,4.031-2.055,8-4,10.789L32,52.789z\"/><g><path fill=\"#394240\" d=\"M32,0C18.746,0,8,10.746,8,24c0,5.219,1.711,10.008,4.555,13.93c0.051,0.094,0.059,0.199,0.117,0.289    l16,24C29.414,63.332,30.664,64,32,64s2.586-0.668,3.328-1.781l16-24c0.059-0.09,0.066-0.195,0.117-0.289    C54.289,34.008,56,29.219,56,24C56,10.746,45.254,0,32,0z M44,34.789l-12,18l-12-18C18.5,32,16,28.031,16,24    c0-8.836,7.164-16,16-16s16,7.164,16,16C48,28.031,45.945,32,44,34.789z\"/><circle fill=\"#394240\" cx=\"32\" cy=\"24\" r=\"8\"/></g></g></svg>",
+    "eael_custom_cursor_svg_code_pointer": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" version=\"1.0\" id=\"Layer_1\" width=\"100\" height=\"100\" viewBox=\"0 0 64 64\" enable-background=\"new 0 0 64 64\" xml:space=\"preserve\"><g><path fill=\"#F76D57\" d=\"M32,52.789l-12-18C18.5,32,16,28.031,16,24c0-8.836,7.164-16,16-16s16,7.164,16,16   c0,4.031-2.055,8-4,10.789L32,52.789z\"/><g><path fill=\"#394240\" d=\"M32,0C18.746,0,8,10.746,8,24c0,5.219,1.711,10.008,4.555,13.93c0.051,0.094,0.059,0.199,0.117,0.289    l16,24C29.414,63.332,30.664,64,32,64s2.586-0.668,3.328-1.781l16-24c0.059-0.09,0.066-0.195,0.117-0.289    C54.289,34.008,56,29.219,56,24C56,10.746,45.254,0,32,0z M44,34.789l-12,18l-12-18C18.5,32,16,28.031,16,24    c0-8.836,7.164-16,16-16s16,7.164,16,16C48,28.031,45.945,32,44,34.789z\"/><circle fill=\"#394240\" cx=\"32\" cy=\"24\" r=\"8\"/></g></g></svg>",
+    "eael_cursor_snowflake_emojis": "❄️"
+  },
+  "version": "0.4",
+  "title": "Unifi Fibre Homepage - BM Final V1",
+  "type": "page"
+}
