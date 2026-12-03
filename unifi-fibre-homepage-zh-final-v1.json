@@ -1,0 +1,3642 @@
+{
+  "content": [
+    {
+      "id": "11f2c239",
+      "settings": {
+        "content_width": "full",
+        "flex_direction": "column",
+        "html_tag": "div",
+        "css_classes": "uf-home-v3",
+        "eael_parallax_layers_list": [],
+        "eael_cl_logics": []
+      },
+      "elements": [
+        {
+          "id": "417ec9a6",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-hero",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "5a56273a",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-hero-layout",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": [],
+                "flex_direction_mobile": "column"
+              },
+              "elements": [
+                {
+                  "id": "3622472b",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-hero-copy",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": [],
+                    "flex_justify_content": "center"
+                  },
+                  "elements": [
+                    {
+                      "id": "13020022",
+                      "settings": {
+                        "editor": "<p>UNIFI 光纤宽频独家优惠</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "30c003",
+                      "settings": {
+                        "title": "<span class=\"uf-accent\">免费上网 6 个月</span>\n或 300Mbps 光纤宽频<br>\n每月仅需 <span style=\"color:#FF6600;\">RM59</span>",
+                        "header_size": "h1",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "5b98a617",
+                      "settings": {
+                        "editor": "<p>申请 300Mbps 光纤宽频，首 10 个月每月仅需 RM59，再送免费 AI 智能室内摄像头，之后每月 RM129。或选择指定配套，享有 6 个月免费上网优惠。须符合相关条款与条件。</p>",
+                        "_css_classes": "uf-lede",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "5b859210",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "html_tag": "div",
+                        "css_classes": "uf-actions",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": [],
+                        "flex_justify_content_mobile": "center"
+                      },
+                      "elements": [
+                        {
+                          "id": "39ec298b",
+                          "settings": {
+                            "text": "查看宽频配套",
+                            "link": {
+                              "url": "#home-fibre-plans",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "ec06d25",
+                          "settings": {
+                            "text": "查询网络覆盖",
+                            "link": {
+                              "url": "https://unifi-fibre.co/unifi-%e8%a6%86%e7%9b%96%e6%9f%a5%e8%af%a2/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-outline",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "23654141",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "html_tag": "div",
+                        "css_classes": "uf-hero-benefits",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": [],
+                        "width": {
+                          "unit": "%",
+                          "size": 100,
+                          "sizes": []
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "9ac50b0",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": [],
+                            "width": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            },
+                            "flex_gap": {
+                              "column": "20",
+                              "row": "20",
+                              "isLinked": true,
+                              "unit": "px",
+                              "size": 20
+                            },
+                            "width_mobile": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "2c847e46",
+                              "settings": {
+                                "image": {
+                                  "id": 6989,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-blue-3.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "6ff3fcdf",
+                              "settings": {
+                                "editor": "<p>高速光纤<br />宽频网络</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": [],
+                                "align_mobile": "center"
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "37859542",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": [],
+                            "width": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            },
+                            "width_mobile": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "6fac9bc0",
+                              "settings": {
+                                "image": {
+                                  "id": 6990,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-tv-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "6aa699bc",
+                              "settings": {
+                                "editor": "<p>适合全家<br>共同使用</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": [],
+                                "align_mobile": "center"
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "3dbe4811",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": [],
+                            "width": {
+                              "unit": "%",
+                              "size": 30,
+                              "sizes": []
+                            },
+                            "width_mobile": {
+                              "unit": "%",
+                              "size": 25,
+                              "sizes": []
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "164472b7",
+                              "settings": {
+                                "image": {
+                                  "id": 6991,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-home-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": [],
+                                "align_mobile": "center"
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "b4013cc",
+                              "settings": {
+                                "editor": "<p>稳定<br />可靠</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": [],
+                                "align_mobile": "center"
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "66279771",
+                  "settings": {
+                    "html": "<picture><source media=\"(max-width: 767px)\" srcset=\"https://unifi-fibre.co/wp-content/uploads/2026/12/hero-family-mobile.webp\" width=\"540\" height=\"360\"><img src=\"https://unifi-fibre.co/wp-content/uploads/2026/12/hero-family-desktop.webp\" width=\"539\" height=\"358\" alt=\"一家人坐在沙发上一起使用平板电脑\" loading=\"eager\" fetchpriority=\"high\"></picture>",
+                    "_css_classes": "uf-photo-wrap",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "html",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "674b8047",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-coverage-bar",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "5b25a115",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-coverage-panel",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "1b26cb5f",
+                  "settings": {
+                    "image": {
+                      "id": 6992,
+                      "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-location-blue-3.png"
+                    },
+                    "image_size": "full",
+                    "_css_classes": "uf-icon",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "image",
+                  "elType": "widget"
+                },
+                {
+                  "id": "38e1cd9f",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-coverage-copy",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "1ff438a5",
+                      "settings": {
+                        "title": "您的住址有 Unifi Fibre 覆盖吗？",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "693af782",
+                      "settings": {
+                        "editor": "<p>查询您所在地区的光纤宽频覆盖。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "1166e5c7",
+                  "settings": {
+                    "text": "查询网络覆盖",
+                    "link": {
+                      "url": "https://unifi-fibre.co/unifi-%e8%a6%86%e7%9b%96%e6%9f%a5%e8%af%a2/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_css_classes": "uf-btn",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "210f7b2e",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-home-packages",
+            "_element_id": "home-fibre-plans",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "525bf75f",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "1c1cf281",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "26198640",
+                      "settings": {
+                        "editor": "<p>宽频配套</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "e6e5ce6",
+                      "settings": {
+                        "title": "Unifi Fibre 宽频配套<span class=\"uf-accent\">适合每个家庭</span>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "271a823c",
+                      "settings": {
+                        "editor": "<p>选择适合您家庭的网速，了解最新优惠。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "48caaa50",
+                  "settings": {
+                    "editor": "<p>请在申请时确认您选择的优惠。</p>",
+                    "_css_classes": "uf-plans-note",
+                    "eael_vto_writing_gradient_color_repeater": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                },
+                {
+                  "id": "546f0234",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-plans",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "50e5db39",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-100",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "5c9bc951",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "63d1c0d",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">免费上网 6 个月</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "6da38a9",
+                              "settings": {
+                                "title": "100Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "5dec33c2",
+                              "settings": {
+                                "editor": "<p>适合小家庭、公寓住户及日常上网。</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "6352cae",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>下载速度</dt><dd>100Mbps</dd></div><div><dt>上传速度</dt><dd>50Mbps</dd></div><div><dt>路由器</dt><dd>Wi-Fi 6 路由器</dd></div><div><dt>合约期限</dt><dd><span data-uf-field=\"contract\" class=\"\">27 个月</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "73da1f80",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM89</strong><small data-uf-field=\"unit\" class=\"\">/月</small></p><p><span data-uf-field=\"description\" class=\"\">享有 6 个月免费上网，须符合优惠条款。</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "2dde2167",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "6c0d023",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-300 uf-plan-featured",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "1018e86e",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "5b8c3f57",
+                              "settings": {
+                                "editor": "<p>超值推荐</p>",
+                                "_css_classes": "uf-plan-label",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "6ccd42e6",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">RM59/月 + 免费 AI 智能室内摄像头</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "515b1e68",
+                              "settings": {
+                                "title": "300Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "60b9f2ed",
+                              "settings": {
+                                "editor": "<p>适合家庭上网、居家办公和日常娱乐。</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "260cb7b0",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>下载速度</dt><dd>300Mbps</dd></div><div><dt>上传速度</dt><dd>50Mbps</dd></div><div><dt>路由器</dt><dd>Wi-Fi 6 路由器</dd></div><div><dt>合约期限</dt><dd><span data-uf-field=\"contract\" class=\"\">27 个月</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "74427b0",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM59</strong><small data-uf-field=\"unit\" class=\"\">/月</small></p><p><span data-uf-field=\"description\" class=\"\">首 10 个月享优惠月费，之后 RM129/月。</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\">免费赠送 1 台 AI 智能室内摄像头</span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "517384ba",
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">请启用 JavaScript 以比较此配套的优惠。</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "html",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "67bb08e",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "490ee68f",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-500 uf-plan-featured",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "58c302f7",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "42ac9a0e",
+                              "settings": {
+                                "editor": "<p>高速推荐</p>",
+                                "_css_classes": "uf-plan-label",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "39c742d9",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">RM79/月 + 免费 AI 智能室内摄像头</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "24203fb6",
+                              "settings": {
+                                "title": "500Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "79ee8104",
+                              "settings": {
+                                "editor": "<p>适合串流影音、游戏和多台设备同时联网。</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "5f64cb5f",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>下载速度</dt><dd>500Mbps</dd></div><div><dt>上传速度</dt><dd>100Mbps</dd></div><div><dt>路由器</dt><dd>Wi-Fi 6 路由器</dd></div><div><dt>合约期限</dt><dd><span data-uf-field=\"contract\" class=\"\">27 个月</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "761c3485",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM79</strong><small data-uf-field=\"unit\" class=\"\">/月</small></p><p><span data-uf-field=\"description\" class=\"\">首 10 个月享优惠月费，之后 RM149/月。</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\">免费赠送 1 台 AI 智能室内摄像头</span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "208e6e17",
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">请启用 JavaScript 以比较此配套的优惠。</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "html",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1e444cc2",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "389eaa86",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-1000",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "40dd79ee",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "130a047",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">免费上网 6 个月</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "142498ef",
+                              "settings": {
+                                "title": "1Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1fd0cae5",
+                              "settings": {
+                                "editor": "<p>适合上网需求较高的大家庭。</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "618a72f0",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>下载速度</dt><dd>1Gbps</dd></div><div><dt>上传速度</dt><dd>500Mbps</dd></div><div><dt>路由器</dt><dd>Wi-Fi 7 路由器</dd></div><div><dt>合约期限</dt><dd><span data-uf-field=\"contract\" class=\"\">30 个月</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6e844222",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM249</strong><small data-uf-field=\"unit\" class=\"\">/月</small></p><p><span data-uf-field=\"description\" class=\"\">享有 6 个月免费上网，须符合优惠条款。</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "208d13b5",
+                          "settings": {
+                            "html": "<div class=\"uf-options\"><p class=\"uf-noscript-note\">请启用 JavaScript 以比较此配套的优惠。</p></div><p class=\"uf-promo-status uf-sr\" role=\"status\" aria-live=\"polite\" aria-atomic=\"true\"></p>",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "html",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "32c756c0",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "6af4be33",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-plan uf-plan-2000",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "35a91c7f",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-plan-intro",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "4110783a",
+                              "settings": {
+                                "editor": "<p><span data-uf-field=\"badge\" class=\"\">家用光纤宽频</span></p>",
+                                "_css_classes": "uf-offer-badge",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1660ee5",
+                              "settings": {
+                                "title": "2Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "661a5d70",
+                              "settings": {
+                                "editor": "<p>适合有多台高流量设备的家庭。</p>",
+                                "_css_classes": "uf-lede",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "4f71faea",
+                          "settings": {
+                            "editor": "<dl class=\"uf-specs\"><div><dt>下载速度</dt><dd>2Gbps</dd></div><div><dt>上传速度</dt><dd>1Gbps</dd></div><div><dt>路由器</dt><dd>Wi-Fi 7 路由器</dd></div><div><dt>合约期限</dt><dd><span data-uf-field=\"contract\" class=\"\">24 个月</span></dd></div></dl>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "4a30b270",
+                          "settings": {
+                            "editor": "<p class=\"uf-price\"><strong data-uf-field=\"price\" class=\"\">RM319</strong><small data-uf-field=\"unit\" class=\"\">/月</small></p><p><span data-uf-field=\"description\" class=\"\">每月宽频配套费用。</span></p><p><span data-uf-field=\"device\" class=\"uf-offer-device\"></span></p>",
+                            "_css_classes": "uf-offer-info",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "63655251",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "2d7895d4",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-benefits-bar",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "2250a742",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-four",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "2eaa4aa5",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "3e919e8b",
+                      "settings": {
+                        "image": {
+                          "id": 6993,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-truck-blue-2.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "6d993933",
+                      "settings": {
+                        "editor": "<p><strong>免费安装</strong>标准安装</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "3a7623da",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "72b107ac",
+                      "settings": {
+                        "image": {
+                          "id": 6994,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-router-blue-2.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "7d0691c1",
+                      "settings": {
+                        "editor": "<p><strong>Wi-Fi 路由器</strong>配套已包含</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "eafb99f",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "51163dfa",
+                      "settings": {
+                        "image": {
+                          "id": 6995,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-infinity-blue-2.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "ca53caa",
+                      "settings": {
+                        "editor": "<p><strong>无限流量</strong>不设流量上限</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "35de7f64",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-benefit",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "7f9bd819",
+                      "settings": {
+                        "image": {
+                          "id": 6996,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-headset-blue-3.png"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-icon",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "b1d6932",
+                      "settings": {
+                        "editor": "<p><strong>本地客户服务</strong>贴心协助</p>",
+                        "_css_classes": "uf-benefit-text",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": [],
+                        "align": "center"
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "5dcadff4",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-netflix-packages",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "74f8fccb",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "28d30cf3",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-netflix-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "59f39ab2",
+                      "settings": {
+                        "editor": "<p>光纤宽频 + Netflix</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "116049df",
+                      "settings": {
+                        "title": "Unifi Fibre + Netflix 配套",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "19a083cb",
+                      "settings": {
+                        "editor": "<p>选择光纤宽频与 Netflix 配套，无限畅享无广告电影、剧集和手游。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "5de01e6",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-netflix-list",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "69db4938",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "17b3ccbb",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "6ec37c07",
+                              "settings": {
+                                "title": "100Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "dc6de4e",
+                              "settings": {
+                                "editor": "<p>上传 50Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "6ae0326a",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Basic</strong>Wi-Fi 6 一体机</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "53c38e55",
+                          "settings": {
+                            "editor": "<p>每次可在 1 台兼容设备上以 HD 下载和观看。</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6328e7d",
+                          "settings": {
+                            "editor": "<p><del>建议零售价 RM128.90/月</del></p><p class=\"uf-price\"><strong>RM118.90</strong><small>/月</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "4edef13d",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "2f6eb01",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "ffee862",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "2881a78c",
+                              "settings": {
+                                "title": "300Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "54f90072",
+                              "settings": {
+                                "editor": "<p>上传 50Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "1049023",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Basic</strong>Wi-Fi 6 一体机</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "390c771d",
+                          "settings": {
+                            "editor": "<p>每次可在 1 台兼容设备上以 HD 下载和观看。</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "62315b9d",
+                          "settings": {
+                            "editor": "<p><del>建议零售价 RM168.90/月</del></p><p class=\"uf-price\"><strong>RM132</strong><small>/月</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "73762b9e",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "532f94f0",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "425b2f40",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "3994c51a",
+                              "settings": {
+                                "title": "500Mbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "467a2667",
+                              "settings": {
+                                "editor": "<p>上传 100Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "4dfa76",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 一体机</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "615c0bc6",
+                          "settings": {
+                            "editor": "<p>可同时在 2 台兼容设备上以 Full HD 下载和观看。</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "405a1535",
+                          "settings": {
+                            "editor": "<p><del>建议零售价 RM208.90/月</del></p><p class=\"uf-price\"><strong>RM203.90</strong><small>/月</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "eda6af9",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "77674548",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "6c8af676",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "784f169f",
+                              "settings": {
+                                "title": "1Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "df91fdf",
+                              "settings": {
+                                "editor": "<p>上传 500Mbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "206a05e",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 一体机</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "7546dd9a",
+                          "settings": {
+                            "editor": "<p>可同时在 2 台兼容设备上以 Full HD 下载和观看。</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "a3abecd",
+                          "settings": {
+                            "editor": "<p><del>建议零售价 RM338.90/月</del></p><p class=\"uf-price\"><strong>RM293.90</strong><small>/月</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "39ce659b",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "7a902241",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-netflix-row",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "118df1ad",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "78fe50d",
+                              "settings": {
+                                "title": "2Gbps",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "69274a5c",
+                              "settings": {
+                                "editor": "<p>上传 1Gbps</p>",
+                                "_css_classes": "uf-netflix-tier",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "2e97b9ad",
+                          "settings": {
+                            "editor": "<p><strong>Netflix Standard</strong>Wi-Fi 6 一体机</p>",
+                            "_css_classes": "uf-netflix-tier",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "79abaaa",
+                          "settings": {
+                            "editor": "<p>可同时在 2 台兼容设备上以 Full HD 下载和观看。</p>",
+                            "_css_classes": "uf-netflix-detail",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "3d59037c",
+                          "settings": {
+                            "editor": "<p><del>建议零售价 RM368.90/月</del></p><p class=\"uf-price\"><strong>RM363.90</strong><small>/月</small></p>",
+                            "_css_classes": "uf-netflix-price",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "987663d",
+                          "settings": {
+                            "text": "立即申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "134baf11",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-lifestyle",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "2cc9dccc",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "5e5d5624",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "138f89a3",
+                      "settings": {
+                        "title": "精彩每一刻<span class=\"uf-accent\">尽在家中</span>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "36069c1e",
+                      "settings": {
+                        "editor": "<p>稳定的光纤宽频，让您畅享喜爱的活动。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "5313f3",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-four",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "10a825d6",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "12ab959d",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "78df9c66",
+                              "settings": {
+                                "image": {
+                                  "id": 6997,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/entertainment-streaming-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-entertainment-streaming",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "5992d4fd",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"一家人一起在电视上观看串流节目\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "434afa73",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "243b857e",
+                              "settings": {
+                                "image": {
+                                  "id": 6998,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-tv-orange-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "308aca85",
+                              "settings": {
+                                "title": "影音娱乐",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "3b9ad943",
+                              "settings": {
+                                "editor": "<p>畅看您喜爱的电影和节目。</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "fce3a4",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "5a2c654b",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "645382cc",
+                              "settings": {
+                                "image": {
+                                  "id": 6999,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/online-gaming-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-online-gaming",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "ffd11d0",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"一名玩家戴着耳机用台式电脑玩游戏\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "23cb7d74",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "1ae49a2f",
+                              "settings": {
+                                "image": {
+                                  "id": 7000,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-gaming-orange-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "527c25ca",
+                              "settings": {
+                                "title": "线上游戏",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "b641dd5",
+                              "settings": {
+                                "editor": "<p>畅玩您喜爱的游戏，保持稳定连接。</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "2f0771a8",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "112e3679",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "5e18598a",
+                              "settings": {
+                                "image": {
+                                  "id": 7001,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/work-study-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-work-study",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "15c196c5",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"一名女士在家用笔记本电脑办公\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "1ce81d22",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "592e9b63",
+                              "settings": {
+                                "image": {
+                                  "id": 7002,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-laptop-orange-3.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "28dd2bfe",
+                              "settings": {
+                                "title": "居家办公与学习",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "305e183d",
+                              "settings": {
+                                "editor": "<p>保持网络畅通，提高效率。</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "62d2725f",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "article",
+                        "css_classes": "uf-life-card",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "33601309",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-photo-alt",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "71d1129c",
+                              "settings": {
+                                "image": {
+                                  "id": 7003,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/connected-family-2.webp"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-photo uf-photo-connected-family",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "236637d1",
+                              "settings": {
+                                "editor": "<p><span data-uf-alt=\"一家人在家一起使用手机和平板电脑\" aria-hidden=\"true\"></span></p>",
+                                "_css_classes": "uf-alt-widget",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "4211d7d9",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-stack uf-life-copy",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "782dbc0",
+                              "settings": {
+                                "image": {
+                                  "id": 7004,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-orange-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1b713779",
+                              "settings": {
+                                "title": "全家畅享宽频",
+                                "header_size": "h3",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "heading",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "602f50d5",
+                              "settings": {
+                                "editor": "<p>全家人都能轻松上网。</p>",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "1bf5224d",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-why-choose-us",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "6a58de0a",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-split",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "6e9723ad",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-photo-alt",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "139a0546",
+                      "settings": {
+                        "image": {
+                          "id": 7005,
+                          "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/customer-support-2.webp"
+                        },
+                        "image_size": "full",
+                        "_css_classes": "uf-photo uf-photo-customer-support",
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "image",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1eeb606a",
+                      "settings": {
+                        "editor": "<p><span data-uf-alt=\"一名佩戴耳机的客服人员\" aria-hidden=\"true\"></span></p>",
+                        "_css_classes": "uf-alt-widget",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "38e2c36",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "147fe402",
+                      "settings": {
+                        "editor": "<p>您信赖的光纤宽频伙伴</p>",
+                        "_css_classes": "uf-eyebrow",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3fb32098",
+                      "settings": {
+                        "title": "宽频配套，更有贴心服务",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "729b9281",
+                      "settings": {
+                        "editor": "<p>我们帮您挑选适合家中使用的光纤宽频配套。</p>",
+                        "_css_classes": "uf-lede",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "7f0ef8c7",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-why-list",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "12a36b91",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "7ebe9745",
+                              "settings": {
+                                "image": {
+                                  "id": 7006,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-shield-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "1d51b613",
+                              "settings": {
+                                "editor": "<p><strong>Unifi 授权经销商</strong><span>提供正规配套，并协助您申请。</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "5943fcc8",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "35634de",
+                              "settings": {
+                                "image": {
+                                  "id": 7007,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-gift-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "177ace15",
+                              "settings": {
+                                "editor": "<p><strong>最新优惠</strong><span>了解现有折扣与设备优惠。</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "571722a1",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "3d3eb3db",
+                              "settings": {
+                                "image": {
+                                  "id": 7008,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-users-blue-2.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "c1467b9",
+                              "settings": {
+                                "editor": "<p><strong>专业咨询</strong><span>找出适合您家庭需求的配套。</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        },
+                        {
+                          "id": "4426ae04",
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "html_tag": "div",
+                            "css_classes": "uf-benefit",
+                            "eael_parallax_layers_list": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [
+                            {
+                              "id": "20218f4a",
+                              "settings": {
+                                "image": {
+                                  "id": 7009,
+                                  "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-headset-blue-4.png"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "uf-icon",
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "image",
+                              "elType": "widget"
+                            },
+                            {
+                              "id": "52bdb256",
+                              "settings": {
+                                "editor": "<p><strong>售后服务</strong><span>为您提供申请和开通协助。</span></p>",
+                                "_css_classes": "uf-benefit-text",
+                                "eael_vto_writing_gradient_color_repeater": [],
+                                "eael_cl_logics": []
+                              },
+                              "elements": [],
+                              "isInner": false,
+                              "widgetType": "text-editor",
+                              "elType": "widget"
+                            }
+                          ],
+                          "isInner": true,
+                          "elType": "container"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "11a114a6",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-application-process",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "42f62a8",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "17f5ec09",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "b361a77",
+                      "settings": {
+                        "title": "轻松上网只需<span class=\"uf-accent\">4 个步骤</span>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "3464367e",
+                      "settings": {
+                        "editor": "<p>申请 Unifi Fibre，简单又方便。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "554d3c76",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-four uf-steps",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "715e336",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "6d141911",
+                          "settings": {
+                            "image": {
+                              "id": 7010,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-location-blue-4.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "43ba998a",
+                          "settings": {
+                            "title": "查询网络覆盖",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "41389d60",
+                          "settings": {
+                            "editor": "<p>查询您的住址是否有光纤宽频覆盖。</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "56b19ef7",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "6e99d8c7",
+                          "settings": {
+                            "image": {
+                              "id": 7011,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-clipboard-blue-2.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6bbea620",
+                          "settings": {
+                            "title": "选择宽频配套",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "c684b1e",
+                          "settings": {
+                            "editor": "<p>选好配套后即可网上申请。</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "5e8b581",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "3ae930ab",
+                          "settings": {
+                            "image": {
+                              "id": 7012,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-calendar-blue-2.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "3f35685a",
+                          "settings": {
+                            "title": "安排安装",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "1b482481",
+                          "settings": {
+                            "editor": "<p>我们的团队将协助安排安装。</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "5b7595eb",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-stack uf-step",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "500bf9a2",
+                          "settings": {
+                            "image": {
+                              "id": 7013,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/icon-wifi-blue-4.png"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-icon",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "5b295698",
+                          "settings": {
+                            "title": "开通上网",
+                            "header_size": "h3",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "heading",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "280263c0",
+                          "settings": {
+                            "editor": "<p>在家即可畅用 Unifi Fibre。</p>",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "3dfbdbc6",
+                  "settings": {
+                    "text": "立即网上申请",
+                    "link": {
+                      "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                      "is_external": "",
+                      "nofollow": "",
+                      "custom_attributes": ""
+                    },
+                    "_css_classes": "uf-btn uf-center",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "button",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "3b02126d",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-faq",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "744cbb4",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-flow",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "7b08e6c9",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack uf-section-head",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "5ed4450e",
+                      "settings": {
+                        "title": "常见问题",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "115bcc75",
+                      "settings": {
+                        "editor": "<p>申请前，先了解这些常见问题。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "3cd2ca95",
+                  "settings": {
+                    "tabs": [
+                      {
+                        "_id": "5f48828",
+                        "tab_title": "我的住址有 Unifi Fibre 覆盖吗？",
+                        "tab_content": "<p>请前往<a href=\"https://unifi-fibre.co/unifi-%e8%a6%86%e7%9b%96%e6%9f%a5%e8%af%a2/\">网络覆盖查询页面</a>并提供安装地址，以便团队查询当地是否有光纤宽频覆盖。</p>"
+                      },
+                      {
+                        "_id": "9bcff62",
+                        "tab_title": "如何享有免费上网 6 个月的优惠？",
+                        "tab_content": "<p>指定配套可享免费上网六个月。合约期限因配套而异，请向销售团队确认资格及免月费的生效时间。</p>"
+                      },
+                      {
+                        "_id": "8e31d35",
+                        "tab_title": "合约期限是多久？",
+                        "tab_content": "<p>视配套和优惠而定。页面所列家用光纤配套的合约期限为 24、27、30 或 36 个月，请以您所选优惠显示的期限为准。</p>"
+                      },
+                      {
+                        "_id": "efc7942",
+                        "tab_title": "配套包含 Wi-Fi 路由器吗？",
+                        "tab_content": "<p>包含。以上家用光纤配套均配有 Wi-Fi 路由器。请查看所选配套列出的设备，并向销售团队确认型号。</p>"
+                      },
+                      {
+                        "_id": "17f3fd0",
+                        "tab_title": "安装需要付费吗？",
+                        "tab_content": "<p>标准安装免费，包含最长 50 米的室内光纤布线。暗线、天花板布线或定制布线可能由承包商另行收费。</p>"
+                      },
+                      {
+                        "_id": "a82ed51",
+                        "tab_title": "安装需要多长时间？",
+                        "tab_content": "<p>安装安排视您的地址及可预约时段而定，请向销售团队确认预计安装时间。</p>"
+                      },
+                      {
+                        "_id": "45dcfe2",
+                        "tab_title": "日后可以升级配套吗？",
+                        "tab_content": "<p>更换配套前，请向销售团队确认您的地址有哪些升级选项，以及合约或优惠是否会有所变动。</p>"
+                      },
+                      {
+                        "_id": "73e129c",
+                        "tab_title": "如何申请 Unifi Fibre？",
+                        "tab_content": "<p>请选择配套并填写<a href=\"https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/\">网上申请表格</a>。申请时，请向销售团队确认您的优惠。</p>"
+                      }
+                    ],
+                    "title_html_tag": "h3",
+                    "_css_classes": "uf-faq-list",
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "accordion",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "445ff300",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-final-cta",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "252f7813",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-split",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "1572439f",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "559e01c1",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-photo-alt",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "417a9829",
+                          "settings": {
+                            "image": {
+                              "id": 7014,
+                              "url": "https://unifi-fibre.co/wp-content/uploads/2026/12/router-promo-2.webp"
+                            },
+                            "image_size": "full",
+                            "_css_classes": "uf-photo uf-photo-router-promo",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "image",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "6b1bc4b9",
+                          "settings": {
+                            "editor": "<p><span data-uf-alt=\"配有四根直立天线的白色 Wi-Fi 路由器示意图\" aria-hidden=\"true\"></span></p>",
+                            "_css_classes": "uf-alt-widget",
+                            "eael_vto_writing_gradient_color_repeater": [],
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "text-editor",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    },
+                    {
+                      "id": "2579c7bb",
+                      "settings": {
+                        "editor": "<p>路由器图片仅供参考。</p>",
+                        "_css_classes": "uf-image-note",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                },
+                {
+                  "id": "1dd55484",
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "column",
+                    "html_tag": "div",
+                    "css_classes": "uf-stack",
+                    "eael_parallax_layers_list": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [
+                    {
+                      "id": "3d2139c9",
+                      "settings": {
+                        "title": "想让家里的网速更快吗？",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "1d421822",
+                      "settings": {
+                        "editor": "<p>查询网络覆盖，找到适合您家庭的 Unifi Fibre 宽频配套。</p>",
+                        "eael_vto_writing_gradient_color_repeater": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [],
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "elType": "widget"
+                    },
+                    {
+                      "id": "48f0a43e",
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "html_tag": "div",
+                        "css_classes": "uf-actions",
+                        "eael_parallax_layers_list": [],
+                        "eael_cl_logics": []
+                      },
+                      "elements": [
+                        {
+                          "id": "db7c49b",
+                          "settings": {
+                            "text": "查询网络覆盖",
+                            "link": {
+                              "url": "https://unifi-fibre.co/unifi-%e8%a6%86%e7%9b%96%e6%9f%a5%e8%af%a2/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-orange",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        },
+                        {
+                          "id": "7e0b4ca1",
+                          "settings": {
+                            "text": "立即网上申请",
+                            "link": {
+                              "url": "https://unifi-fibre.co/zh/%e7%94%b3%e8%af%b7unifi%e5%ae%b6%e5%ba%ad/",
+                              "is_external": "",
+                              "nofollow": "",
+                              "custom_attributes": ""
+                            },
+                            "_css_classes": "uf-btn uf-btn-white",
+                            "eael_cl_logics": []
+                          },
+                          "elements": [],
+                          "isInner": false,
+                          "widgetType": "button",
+                          "elType": "widget"
+                        }
+                      ],
+                      "isInner": true,
+                      "elType": "container"
+                    }
+                  ],
+                  "isInner": true,
+                  "elType": "container"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        },
+        {
+          "id": "7b727a84",
+          "settings": {
+            "content_width": "full",
+            "flex_direction": "column",
+            "html_tag": "section",
+            "css_classes": "uf-section uf-home-terms",
+            "eael_parallax_layers_list": [],
+            "eael_cl_logics": []
+          },
+          "elements": [
+            {
+              "id": "566883b7",
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "html_tag": "div",
+                "css_classes": "uf-shell uf-stack",
+                "eael_parallax_layers_list": [],
+                "eael_cl_logics": []
+              },
+              "elements": [
+                {
+                  "id": "9632672",
+                  "settings": {
+                    "title": "条款与条件",
+                    "eael_vto_writing_gradient_color_repeater": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "heading",
+                  "elType": "widget"
+                },
+                {
+                  "id": "a18bbf1",
+                  "settings": {
+                    "editor": "<ul>\n    <li>所示价格不含 6% 服务税。</li>\n    <li>免费标准安装包含最长 50 米的室内光纤布线。暗线、天花板布线或定制布线可能由外部承包商收费。</li>\n    <li>新申请 Unifi Home 的用户须在安装完成后 10 天内预付 RM100。</li>\n    <li>合约期限因配套及优惠而异。申请前，请向销售团队确认您所选的优惠及申请资格。</li>\n    <li>详情请参阅现有的<a href=\"https://unifi-fibre.co/terms-conditions/\">条款与条件</a>。</li>\n  </ul>",
+                    "eael_vto_writing_gradient_color_repeater": [],
+                    "eael_cl_logics": []
+                  },
+                  "elements": [],
+                  "isInner": false,
+                  "widgetType": "text-editor",
+                  "elType": "widget"
+                }
+              ],
+              "isInner": true,
+              "elType": "container"
+            },
+            {
+              "id": "cd4a9e0",
+              "settings": {
+                "html": "<style>\n/* Homepage only. Import as written so the root selector applies to the root itself.\n   The selectors support standalone markup and Elementor full-width flex containers. */\n.uf-home-v3 {\n  --uf-blue: #2400df;\n  --uf-orange: #ff6600;\n  --uf-orange-text: #c14900;\n  --uf-navy: #100b36;\n  --uf-ink: #333333;\n  --uf-muted: #5c586a;\n  --uf-lavender: #f5f2ff;\n  --uf-white: #fff;\n  --uf-warm: #faf8f5;\n  --uf-border: #e8e5f0;\n  --uf-gap: 24px;\n  --uf-gutter: 32px;\n  --uf-section-y: 80px;\n  --uf-radius: 16px;\n  --uf-shadow: 0 12px 32px #100b360b;\n  --uf-heading: Poppins, 'Trebuchet MS', system-ui, sans-serif;\n  display: block;\n  margin: 0;\n  width: 100%;\n  max-width: none;\n  padding: 0;\n  gap: 0;\n  color: var(--uf-ink);\n  background: white;\n  font: 400 1rem/1.55 Inter, system-ui, sans-serif;\n  text-align: left;\n  isolation: isolate;\n}\n.uf-home-v3 *, .uf-home-v3 *::before, .uf-home-v3 *::after { box-sizing: border-box; }\n.uf-home-v3 :where(.e-con, .elementor-widget, .elementor-widget-container) { min-width: 0; }\n.uf-home-v3 :where(.e-con) { padding: 0; --padding-inline-start: 0px; --padding-inline-end: 0px; --padding-block-start: 0px; --padding-block-end: 0px; }\n.uf-home-v3 :where(.elementor-widget) { width: auto; margin: 0; --kit-widget-spacing: 0px; }\n.uf-home-v3 :where(.elementor-widget-text-editor, .elementor-widget-heading) { align-self: stretch; }\n.uf-home-v3 :is(h1,h2,h3,h4,p,ul,ol,dl,dd) { margin: 0; }\n.uf-home-v3 :is(h1,h2,h3,h4,.uf-price) { font-family: var(--uf-heading); }\n.uf-home-v3 :is(h1,h2,h3,h4) { color: var(--uf-navy); font-weight: 800; text-wrap: balance; }\n.uf-home-v3 h1 { font-size: clamp(3rem, 3.9vw, 3.5rem); line-height: 1.05; letter-spacing: -.055em; color: var(--uf-blue); }\n.uf-home-v3 h2 { font-size: clamp(2.25rem, 3vw, 2.5rem); line-height: 1.14; letter-spacing: -.04em; }\n.uf-home-v3 h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.025em; }\n.uf-home-v3 .uf-accent { color: var(--uf-orange-text); }\n.uf-home-v3 .uf-section { display: block; padding-block: var(--uf-section-y); width: 100%; }\n.uf-home-v3 .uf-shell { width: min(1280px, calc(100% - var(--uf-gutter) * 2)); max-width: none; margin-inline: auto; }\n.uf-home-v3 .uf-flow { display: grid; gap: var(--uf-gap); }\n.uf-home-v3 .uf-stack { display: grid; gap: 12px; }\n.uf-home-v3 .uf-section-head { text-align: center; max-width: 720px; margin-inline: auto; }\n.uf-home-v3 .uf-section-head p, .uf-home-v3 .uf-lede { color: var(--uf-muted); }\n.uf-home-v3 .uf-eyebrow, .uf-home-v3 .uf-section-head .uf-eyebrow p { color: var(--uf-blue); font-size: .78rem; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }\n.uf-home-v3 .uf-btn :is(a,.elementor-button), .uf-home-v3 a.uf-btn {\n  display: inline-flex;\n  width: fit-content;\n  max-width: 100%;\n  min-height: 46px;\n  align-items: center;\n  justify-content: center;\n  text-align: center;\n  padding: 10px 17px;\n  border: 1px solid var(--uf-blue);\n  border-radius: 10px;\n  background: var(--uf-blue);\n  color: white;\n  font: 750 .91rem/1.35 Inter, system-ui, sans-serif;\n  text-decoration: none;\n}\n.uf-home-v3 .uf-btn :is(a,.elementor-button):hover, .uf-home-v3 a.uf-btn:hover { background: #1a00a0; color: white; }\n.uf-home-v3 .uf-btn-outline :is(a,.elementor-button), .uf-home-v3 a.uf-btn-outline { background: transparent; color: var(--uf-blue); }\n.uf-home-v3 .uf-btn-white :is(a,.elementor-button), .uf-home-v3 a.uf-btn-white { background: transparent; color: white; border-color: white; }\n.uf-home-v3 .uf-btn-orange :is(a,.elementor-button), .uf-home-v3 a.uf-btn-orange { background: var(--uf-orange); color: #211039; border-color: var(--uf-orange); }\n.uf-home-v3 .uf-btn-orange :is(a,.elementor-button):hover, .uf-home-v3 a.uf-btn-orange:hover { background: #ff8b42; color: #211039; }\n.uf-home-v3 :focus-visible { outline: 3px solid #3e55d7; outline-offset: 3px; }\n.uf-home-v3 .uf-final-cta :focus-visible { outline-color: white; }\n.uf-home-v3 .uf-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }\n.uf-home-v3 .uf-photo img, .uf-home-v3 .uf-photo-wrap img { display: block; width: 100%; height: auto; border-radius: var(--uf-radius); }\n.uf-home-v3 .uf-icon { flex: none; display: grid; place-items: center; width: 43px; height: 43px; border-radius: 50%; background: var(--uf-lavender); }\n.uf-home-v3 .uf-icon img { display: block; width: 23px; height: 23px; object-fit: contain; }\n.uf-home-v3 .uf-sr, .uf-home-v3 .uf-photo-alt [data-uf-alt] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }\n.uf-home-v3 :is(.uf-photo-alt .uf-alt-widget,.uf-runtime) { display: none; }\n\n/* Hero and coverage handoff */\n.uf-home-v3 .uf-hero { background: radial-gradient(ellipse at 92% 25%, #eee8ff, transparent 56%), var(--uf-warm); }\n.uf-home-v3 .uf-hero-layout { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr); align-items: center; gap: clamp(28px, 4vw, 64px); }\n.uf-home-v3 .uf-hero-copy { gap: 20px; }\n.uf-home-v3 .uf-hero h1 .uf-accent { display: block; }\n.uf-home-v3 .uf-hero .uf-eyebrow p { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #e1d8ff; background: white; border-radius: 100px; padding: 6px 11px; }\n.uf-home-v3 .uf-hero .uf-eyebrow p::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--uf-orange); }\n.uf-home-v3 .uf-hero .uf-lede { max-width: 475px; }\n.uf-home-v3 .uf-hero picture { display: block; border-radius: 24px; }\n.uf-home-v3 .uf-hero .uf-photo-wrap { border-radius: 24px; background: #e9dffd; box-shadow: 0 19px 48px #210c571c; }\n.uf-home-v3 .uf-hero .uf-photo-wrap img { border-radius: inherit; }\n.uf-home-v3 .uf-hero-benefits { display: flex; flex-wrap: wrap; gap: 12px 17px; }\n.uf-home-v3 .uf-benefit { display: flex; min-width: 0; align-items: center; gap: 10px; }\n.uf-home-v3 .uf-hero-benefits .uf-benefit { flex: 0 1 auto; color: var(--uf-navy); font-weight: 700; font-size: .86rem; line-height: 1.25; }\n.uf-home-v3 .uf-hero-benefits .uf-icon { width: 35px; height: 35px; }\n.uf-home-v3 .uf-hero-benefits .uf-icon img { width: 20px; height: 20px; }\n.uf-home-v3 .uf-coverage-bar { padding-block: 20px 0; }\n.uf-home-v3 .uf-coverage-panel { display: grid; grid-template-columns: auto minmax(0,1fr) auto; align-items: center; gap: 16px; background: var(--uf-lavender); border: 1px solid var(--uf-border); padding: 19px 23px; border-radius: var(--uf-radius); box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-coverage-panel .uf-icon { width: 49px; height: 49px; background: white; }\n.uf-home-v3 .uf-coverage-copy { gap: 3px; }\n.uf-home-v3 .uf-coverage-copy h2 { font-size: clamp(1.14rem, 2vw, 1.42rem); letter-spacing: -.02em; text-wrap: initial; }\n.uf-home-v3 .uf-coverage-copy p { font-size: .94rem; color: var(--uf-muted); }\n\n/* The home plans share visible, editable default prices. JS changes their text in place. */\n.uf-home-v3 .uf-home-packages .uf-flow, .uf-home-v3 .uf-lifestyle .uf-flow, .uf-home-v3 .uf-application-process .uf-flow { gap: 35px; }\n.uf-home-v3 .uf-plans { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; align-items: stretch; }\n.uf-home-v3 .uf-plan { position: relative; display: flex; flex-direction: column; gap: 14px; background: white; padding: 16px 14px; border: 1px solid var(--uf-border); border-radius: var(--uf-radius); box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-plan-featured { border: 2px solid var(--uf-blue); padding: 15px 13px; background: #fcfaff; }\n.uf-home-v3 .uf-plan-intro { gap: 7px; }\n.uf-home-v3 .uf-plan-intro:not(:has(.uf-plan-label)) { padding-top: 1.55rem; }\n.uf-home-v3 .uf-plan-intro h3 { font-size: clamp(1.5rem, 2.2vw, 2rem); }\n.uf-home-v3 .uf-plan-intro .uf-lede { font-size: .875rem; min-height: 3.9em; }\n.uf-home-v3 .uf-plan-label { color: var(--uf-muted); font-size: .72rem; letter-spacing: .07em; font-weight: 800; text-transform: uppercase; }\n.uf-home-v3 .uf-plan-featured .uf-plan-label { color: var(--uf-blue); }\n.uf-home-v3 .uf-offer-badge { min-height: 38px; display: flex; align-items: start; }\n.uf-home-v3 .uf-offer-badge span { display: inline-block; padding: 5px 8px; border-radius: 6px; background: var(--uf-lavender); color: var(--uf-blue); font-size: .78rem; line-height: 1.35; font-weight: 800; }\n.uf-home-v3 .uf-plan-featured .uf-offer-badge span { background: var(--uf-blue); color: white; }\n.uf-home-v3 .uf-specs { display: grid; gap: 7px; border-top: 1px solid var(--uf-border); border-bottom: 1px solid var(--uf-border); padding-block: 11px; font-size: .81rem; }\n.uf-home-v3 .uf-specs div { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 9px; }\n.uf-home-v3 .uf-specs dt { color: var(--uf-muted); }\n.uf-home-v3 .uf-specs dd { text-align: right; color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 3px; color: var(--uf-navy); }\n.uf-home-v3 .uf-price strong { color: var(--uf-blue); font-size: clamp(1.85rem, 2.5vw, 2.4rem); letter-spacing: -.055em; line-height: 1; }\n.uf-home-v3 .uf-price small { color: var(--uf-muted); font-size: .78rem; }\n.uf-home-v3 .uf-offer-info { min-height: 114px; font-size: .85rem; color: var(--uf-muted); }\n.uf-home-v3 .uf-offer-info .uf-price { margin-bottom: 6px; }\n.uf-home-v3 .uf-offer-device { color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-options fieldset { min-width: 0; margin: 0; padding: 0; border: 0; display: grid; gap: 4px; }\n.uf-home-v3 .uf-options legend { padding: 0 0 5px; font-size: .87rem; font-weight: 750; color: var(--uf-navy); }\n.uf-home-v3 .uf-options label { display: flex; align-items: center; gap: 7px; min-height: 44px; padding: 6px; border: 1px solid var(--uf-border); border-radius: 8px; background: white; color: var(--uf-navy); cursor: pointer; font-size: .81rem; line-height: 1.2; }\n.uf-home-v3 .uf-options label:has(input:checked) { border-color: var(--uf-blue); background: var(--uf-lavender); color: var(--uf-blue); }\n.uf-home-v3 .uf-options input { width: 16px; height: 16px; margin: 0; flex: none; accent-color: var(--uf-blue); }\n.uf-home-v3 .uf-plan .uf-btn { margin-top: auto; }\n.uf-home-v3 .uf-plan :is(.uf-btn a,a.uf-btn) { width: 100%; }\n.uf-home-v3 .uf-plans-note { margin-top: -15px; max-width: 720px; margin-inline: auto; text-align: center; color: var(--uf-muted); font-size: .9rem; }\n.uf-home-v3 .uf-noscript-note { font-size: .86rem; color: var(--uf-muted); }\n.uf-home-v3 .uf-benefits-bar { background: var(--uf-lavender); padding-block: 27px; }\n.uf-home-v3 .uf-four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--uf-gap); }\n.uf-home-v3 .uf-benefits-bar .uf-benefit { padding-inline-start: 14px; }\n.uf-home-v3 .uf-benefits-bar .uf-benefit + .uf-benefit { border-inline-start: 1px solid #dcd3f7; }\n.uf-home-v3 .uf-benefits-bar .uf-icon { background: white; }\n.uf-home-v3 .uf-benefit-text { line-height: 1.35; }\n.uf-home-v3 .uf-benefit-text strong { display: block; color: var(--uf-navy); }\n.uf-home-v3 .uf-benefit-text span { font-size: .9rem; color: var(--uf-muted); }\n\n/* Netflix comparison rows */\n.uf-home-v3 .uf-netflix-packages { background: #17112c; color: white; }\n.uf-home-v3 .uf-netflix-packages h2, .uf-home-v3 .uf-netflix-packages h3 { color: white; }\n.uf-home-v3 .uf-netflix-packages .uf-flow { gap: 27px; }\n.uf-home-v3 .uf-netflix-head { max-width: 760px; }\n.uf-home-v3 .uf-netflix-head .uf-eyebrow { color: #ff9a9e; }\n.uf-home-v3 .uf-netflix-head p { color: #e2daef; }\n.uf-home-v3 .uf-netflix-list { display: grid; border: 1px solid #4a405e; border-radius: var(--uf-radius); background: #211936; }\n.uf-home-v3 .uf-netflix-row { display: grid; grid-template-columns: .8fr 1.1fr 2fr 1.05fr auto; align-items: center; gap: var(--uf-gap); padding: 19px 21px; }\n.uf-home-v3 .uf-netflix-row + .uf-netflix-row { border-top: 1px solid #4a405e; }\n.uf-home-v3 .uf-netflix-row :is(.uf-netflix-detail,.uf-netflix-tier) { font-size: .9rem; color: #e2daef; }\n.uf-home-v3 .uf-netflix-tier strong { display: block; color: white; }\n.uf-home-v3 .uf-netflix-row .uf-price :is(strong,small) { color: white; }\n.uf-home-v3 .uf-netflix-row .uf-price strong { font-size: 1.55rem; }\n.uf-home-v3 .uf-netflix-row del { font-size: .77rem; color: #d0c5df; }\n\n/* Lifestyle and support use different compositions. */\n.uf-home-v3 .uf-life-card { display: grid; align-content: start; gap: 0; background: white; border: 1px solid var(--uf-border); border-radius: var(--uf-radius); overflow: hidden; box-shadow: var(--uf-shadow); }\n.uf-home-v3 .uf-life-card .uf-photo img { border-radius: 0; aspect-ratio: 3/2; object-fit: cover; }\n.uf-home-v3 .uf-life-copy { padding: 16px; gap: 9px; }\n.uf-home-v3 .uf-life-copy .uf-icon { background: #fff1e8; }\n.uf-home-v3 .uf-life-copy p { color: var(--uf-muted); font-size: .92rem; }\n.uf-home-v3 .uf-why-choose-us { background: var(--uf-lavender); }\n.uf-home-v3 .uf-split { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: center; gap: clamp(26px, 5vw, 70px); }\n.uf-home-v3 .uf-why-choose-us .uf-photo img { box-shadow: 0 16px 40px #21124a19; }\n.uf-home-v3 .uf-why-list { display: grid; }\n.uf-home-v3 .uf-why-list .uf-benefit { padding-block: 12px; border-bottom: 1px solid #e2dbf6; }\n.uf-home-v3 .uf-why-list .uf-benefit:last-child { border: 0; }\n.uf-home-v3 .uf-why-list .uf-icon { background: white; }\n\n/* Process, questions, closing CTA and legal */\n.uf-home-v3 .uf-steps { align-items: stretch; }\n.uf-home-v3 .uf-step { position: relative; gap: 8px; text-align: center; align-content: start; }\n.uf-home-v3 .uf-step .uf-icon { margin: 0 auto 7px; width: 67px; height: 67px; }\n.uf-home-v3 .uf-step .uf-icon img { width: 32px; height: 32px; }\n.uf-home-v3 .uf-step p { color: var(--uf-muted); font-size: .94rem; }\n.uf-home-v3 .uf-step:not(:last-child)::after { content: ''; position: absolute; pointer-events: none; top: 33px; height: 1px; width: calc(100% - 66px); left: calc(50% + 45px); background: #ded5ff; }\n.uf-home-v3 .uf-center { justify-self: center; text-align: center; }\n.uf-home-v3 .uf-faq { background: var(--uf-warm); }\n.uf-home-v3 .uf-faq-list { width: 100%; max-width: 1000px; margin-inline: auto; display: grid; gap: 9px; }\n.uf-home-v3 .uf-faq-list :is(details,.elementor-accordion-item) { background: white; border: 1px solid var(--uf-border); border-radius: 12px; }\n.uf-home-v3 .uf-faq-list :is(summary,.elementor-tab-title) { min-height: 53px; padding: 14px 18px; cursor: pointer; color: var(--uf-navy); font-weight: 750; }\n.uf-home-v3 .uf-faq-list summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; list-style: none; }\n.uf-home-v3 .uf-faq-list summary::-webkit-details-marker { display: none; }\n.uf-home-v3 .uf-faq-list summary::after { content: '+'; color: var(--uf-blue); font-size: 1.25rem; line-height: 1; }\n.uf-home-v3 .uf-faq-list details[open] > summary::after { content: '−'; }\n.uf-home-v3 .uf-faq-list :is(.uf-answer,.elementor-tab-content) { padding: 0 18px 15px; color: var(--uf-muted); }\n.uf-home-v3 .uf-faq-list .elementor-accordion-item + .elementor-accordion-item { border-top: 1px solid var(--uf-border); margin-top: 9px; }\n.uf-home-v3 .uf-final-cta { color: white; background: linear-gradient(105deg, #190a94, #2400df); }\n.uf-home-v3 .uf-final-cta h2 { color: white; }\n.uf-home-v3 .uf-final-cta .uf-split { grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr); }\n.uf-home-v3 .uf-final-cta .uf-photo img { max-width: 470px; }\n.uf-home-v3 .uf-final-cta p { color: #f0ebff; }\n.uf-home-v3 .uf-image-note { color: #f0ebff; margin-top: 8px; font-size: .8rem; }\n.uf-home-v3 .uf-home-terms { background: white; padding-block: 40px; }\n.uf-home-v3 .uf-home-terms h2 { font-size: 1.42rem; }\n.uf-home-v3 .uf-home-terms ul { padding-left: 1.25em; }\n.uf-home-v3 .uf-home-terms li + li { margin-top: 5px; }\n.uf-home-v3 .uf-home-terms :is(p,li) { color: var(--uf-muted); font-size: .9rem; }\n.uf-home-v3 :is(.uf-answer,.uf-home-terms) a { color: var(--uf-blue); text-decoration: underline; text-underline-offset: .18em; }\n\n@media (max-width: 1160px) {\n  .uf-home-v3 .uf-plans { grid-template-columns: repeat(6, minmax(0,1fr)); }\n  .uf-home-v3 .uf-plan { grid-column: span 2; }\n  .uf-home-v3 .uf-plan:nth-child(4) { grid-column: 2 / span 2; }\n  .uf-home-v3 .uf-plan:nth-child(5) { grid-column: 4 / span 2; }\n}\n@media (max-width: 1024px) {\n  .uf-home-v3 { --uf-section-y: 60px; --uf-gutter: 24px; --uf-gap: 20px; }\n  .uf-home-v3 h1 { font-size: clamp(2.375rem, 4.5vw, 2.75rem); }\n  .uf-home-v3 h2 { font-size: 2rem; }\n  .uf-home-v3 .uf-netflix-row { gap: 13px; padding-inline: 14px; }\n  .uf-home-v3 .uf-lifestyle .uf-four { grid-template-columns: repeat(2,minmax(0,1fr)); }\n  .uf-home-v3 .uf-benefits-bar .uf-four { gap: 8px; }\n  .uf-home-v3 .uf-hero .uf-btn a { padding-inline: 12px; font-size: .85rem; }\n  .uf-home-v3 .uf-hero-benefits { gap: 9px; }\n  .uf-home-v3 .uf-hero-benefits .uf-benefit { gap: 6px; }\n}\n@media (max-width: 767px) {\n  .uf-home-v3 { --uf-section-y: 40px; --uf-gutter: 20px; --uf-gap: 16px; --uf-radius: 12px; }\n  .uf-home-v3 h1 { font-size: clamp(1.875rem, 8vw, 2.25rem); }\n  .uf-home-v3 h2 { font-size: 1.75rem; }\n  .uf-home-v3 .uf-hero-layout, .uf-home-v3 .uf-split, .uf-home-v3 .uf-final-cta .uf-split { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-hero-copy { gap: 15px; }\n  .uf-home-v3 .uf-hero .uf-btn a { padding-inline: 15px; }\n  .uf-home-v3 .uf-hero :is(.uf-photo-wrap,picture) { border-radius: 16px; }\n  .uf-home-v3 .uf-coverage-panel { grid-template-columns: auto minmax(0,1fr); padding: 14px; }\n  .uf-home-v3 .uf-coverage-panel .uf-btn { grid-column: 1 / -1; width: 100%; }\n  .uf-home-v3 .uf-coverage-panel .uf-btn a { width: 100%; }\n  .uf-home-v3 .uf-plans { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-plan:nth-child(n) { grid-column: auto; padding: 17px; }\n  .uf-home-v3 .uf-plan-intro:not(:has(.uf-plan-label)) { padding-top: 0; }\n  .uf-home-v3 .uf-plan-intro .uf-lede, .uf-home-v3 .uf-offer-badge, .uf-home-v3 .uf-offer-info { min-height: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-four { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px 10px; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit { padding-inline: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit + .uf-benefit { border: 0; }\n  .uf-home-v3 .uf-benefits-bar .uf-icon { width: 32px; height: 32px; }\n  .uf-home-v3 .uf-benefits-bar .uf-icon img { width: 19px; height: 19px; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit-text { font-size: .86rem; }\n  .uf-home-v3 .uf-benefits-bar .uf-benefit-text span { font-size: .8rem; }\n  .uf-home-v3 .uf-netflix-row { grid-template-columns: minmax(0,1fr) minmax(0,1fr); align-items: start; padding: 16px; }\n  .uf-home-v3 .uf-netflix-detail { grid-column: 1 / -1; }\n  .uf-home-v3 .uf-netflix-row .uf-btn { justify-self: end; }\n  .uf-home-v3 .uf-steps { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 26px 15px; }\n  .uf-home-v3 .uf-step:not(:last-child)::after { display: none; }\n  .uf-home-v3 .uf-final-cta .uf-actions { display: grid; }\n  .uf-home-v3 .uf-final-cta .uf-actions .uf-btn, .uf-home-v3 .uf-final-cta .uf-actions .uf-btn a { width: 100%; }\n}\n@media (max-width: 479px) {\n  .uf-home-v3 .uf-lifestyle .uf-four { grid-template-columns: minmax(0,1fr); }\n  .uf-home-v3 .uf-hero-benefits { column-gap: 9px; }\n  .uf-home-v3 .uf-hero-benefits .uf-benefit { gap: 5px; font-size: .755rem; }\n  .uf-home-v3 .uf-hero-benefits .uf-icon { width: 27px; height: 27px; }\n  .uf-home-v3 .uf-hero-benefits .uf-icon img { width: 16px; height: 16px; }\n}\n\n\n/* Chinese text fallback for this homepage only. */\n.uf-home-v3 {\n  --uf-heading: Poppins, \"Noto Sans SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", \"PingFang SC\", \"Trebuchet MS\", system-ui, sans-serif;\n  font-family: Inter, \"Noto Sans SC\", \"Noto Sans CJK SC\", \"Microsoft YaHei\", \"PingFang SC\", system-ui, sans-serif;\n}\n.uf-home-v3 :is(h1,h2,h3,h4) { letter-spacing: normal; }\n.uf-home-v3 h1 { line-height: 1.18; }\n</style>\n<script>\n/* Package amounts are in MYR. Each entry represents one mutually exclusive offer.\n   All home plan prices are supplied reference data pending owner approval. */\n(() => {\n  'use strict';\n\n  const packages = {\n    '100': {\n      speed: '100Mbps', upload: '50Mbps', router: 'Wi-Fi 6 路由器',\n      description: '适合小家庭、公寓住户及日常上网。',\n      offers: [{ id: 'free', fee: 89, freeMonths: 6, contract: 27 }],\n    },\n    '300': {\n      speed: '300Mbps', upload: '50Mbps', router: 'Wi-Fi 6 路由器', tier: '超值推荐',\n      description: '适合家庭上网、居家办公和日常娱乐。',\n      offers: [\n        { id: 'camera', fee: 59, introMonths: 10, regularFee: 129, device: '1 台 AI 智能室内摄像头', contract: 27 },\n        { id: 'free', fee: 129, freeMonths: 6, contract: 30 },\n        { id: 'tv43', fee: 129, addOn: 20, device: '43 英寸智能电视', contract: 36 },\n      ],\n    },\n    '500': {\n      speed: '500Mbps', upload: '100Mbps', router: 'Wi-Fi 6 路由器', tier: '高速推荐',\n      description: '适合串流影音、游戏和多台设备同时联网。',\n      offers: [\n        { id: 'camera', fee: 79, introMonths: 10, regularFee: 149, device: '1 台 AI 智能室内摄像头', contract: 27 },\n        { id: 'free', fee: 149, freeMonths: 6, contract: 30 },\n        { id: 'tv55', fee: 149, addOn: 20, device: '55 英寸智能电视', contract: 36 },\n        { id: 'tv65', fee: 149, addOn: 40, device: '65 英寸智能电视', contract: 36 },\n      ],\n    },\n    '1000': {\n      speed: '1Gbps', upload: '500Mbps', router: 'Wi-Fi 7 路由器',\n      description: '适合上网需求较高的大家庭。',\n      // Non-selectable reference. Availability needs owner confirmation.\n      regularReference: { fee: 249, contract: 24 },\n      offers: [\n        { id: 'free', fee: 249, freeMonths: 6, contract: 30 },\n        { id: 'tv65', fee: 249, addOn: 20, device: '65 英寸智能电视', contract: 36 },\n        { id: 'tv75', fee: 249, addOn: 40, device: '75 英寸智能电视', contract: 36 },\n      ],\n    },\n    '2000': {\n      speed: '2Gbps', upload: '1Gbps', router: 'Wi-Fi 7 路由器',\n      description: '适合有多台高流量设备的家庭。',\n      offers: [{ id: 'standard', fee: 319, contract: 24 }],\n    },\n  };\n\n  function displayOffer(offer) {\n    const { fee, freeMonths, introMonths, regularFee, addOn, device, contract } = offer;\n    const total = fee + (addOn || 0);\n    let badge = '家用光纤宽频';\n    let description = '每月宽频配套费用。';\n    let option = badge;\n    if (introMonths) {\n      badge = `RM${fee}/月 + 免费 AI 智能室内摄像头`;\n      description = `首 ${introMonths} 个月享优惠月费，之后 RM${regularFee}/月。`;\n      option = '优惠月费 + 免费摄像头';\n    } else if (freeMonths) {\n      badge = `免费上网 ${freeMonths} 个月`;\n      description = `享有 ${freeMonths} 个月免费上网，须符合优惠条款。`;\n      option = badge;\n    } else if (addOn) {\n      badge = '智能电视配套';\n      description = `光纤宽频 RM${fee}/月 + 智能电视加购 RM${addOn}/月。`;\n      option = device;\n    }\n    return {\n      badge, description, option,\n      price: `RM${total}`,\n      unit: addOn ? '/月（总费用）' : '/月',\n      contract: `${contract} 个月`,\n      device: device ? (introMonths ? `免费赠送 ${device}` : device) : '',\n    };\n  }\n\n  // The build uses the same formatter to seed editable, static Elementor defaults.\n  if (typeof module === 'object' && module.exports) {\n    module.exports = { packages, displayOffer };\n  }\n  if (typeof document === 'undefined') return;\n\n  function start() {\n    let instance = 0;\n    document.querySelectorAll('.uf-home-v3').forEach((root) => {\n      // Elementor's URL-only media control can omit the alt on remote images.\n      root.querySelectorAll('[class*=\"uf-photo-\"]').forEach((widget) => {\n        const context = widget.closest('.uf-photo-alt');\n        const image = widget.querySelector('img');\n        const alt = context?.querySelector('[data-uf-alt]')?.getAttribute('data-uf-alt');\n        if (image && alt) image.alt = alt;\n      });\n\n      for (const [key, item] of Object.entries(packages)) {\n        root.querySelectorAll(`.uf-plan-${key}`).forEach((card) => {\n          const controls = card.querySelector('.uf-options');\n          const status = card.querySelector('.uf-promo-status');\n          if (!controls || !status || controls.dataset.ready) return;\n          controls.dataset.ready = 'true';\n          if (item.offers.length === 1) return;\n\n          const group = document.createElement('fieldset');\n          const legend = document.createElement('legend');\n          const name = `uf-offer-${key}-${++instance}`;\n          legend.textContent = '选择您的优惠';\n          group.append(legend);\n\n          function show(offer) {\n            const view = displayOffer(offer);\n            for (const field of ['badge', 'price', 'unit', 'description', 'contract', 'device']) {\n              const element = card.querySelector(`[data-uf-field=\"${field}\"]`);\n              if (element) element.textContent = view[field];\n            }\n            status.textContent = `${view.badge}。每月费用 ${view.price}${view.unit}。${view.description} 合约期限 ${view.contract}。${view.device}`;\n          }\n\n          item.offers.forEach((offer, index) => {\n            const label = document.createElement('label');\n            const input = document.createElement('input');\n            input.type = 'radio';\n            input.name = name;\n            input.value = offer.id;\n            input.checked = index === 0;\n            input.addEventListener('change', () => { if (input.checked) show(offer); });\n            label.append(input, document.createTextNode(displayOffer(offer).option));\n            group.append(label);\n          });\n          controls.replaceChildren(group);\n        });\n      }\n    });\n  }\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', start, { once: true });\n  } else {\n    start();\n  }\n})();\n\n</script>",
+                "_css_classes": "uf-runtime",
+                "eael_cl_logics": []
+              },
+              "elements": [],
+              "isInner": false,
+              "widgetType": "html",
+              "elType": "widget"
+            }
+          ],
+          "isInner": true,
+          "elType": "container"
+        }
+      ],
+      "isInner": false,
+      "elType": "container"
+    }
+  ],
+  "page_settings": {
+    "eael_ext_toc_title": "Table of Contents",
+    "eael_custom_cursor_svg_code": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" version=\"1.0\" id=\"Layer_1\" width=\"100\" height=\"100\" viewBox=\"0 0 64 64\" enable-background=\"new 0 0 64 64\" xml:space=\"preserve\"><g><path fill=\"#F76D57\" d=\"M32,52.789l-12-18C18.5,32,16,28.031,16,24c0-8.836,7.164-16,16-16s16,7.164,16,16   c0,4.031-2.055,8-4,10.789L32,52.789z\"/><g><path fill=\"#394240\" d=\"M32,0C18.746,0,8,10.746,8,24c0,5.219,1.711,10.008,4.555,13.93c0.051,0.094,0.059,0.199,0.117,0.289    l16,24C29.414,63.332,30.664,64,32,64s2.586-0.668,3.328-1.781l16-24c0.059-0.09,0.066-0.195,0.117-0.289    C54.289,34.008,56,29.219,56,24C56,10.746,45.254,0,32,0z M44,34.789l-12,18l-12-18C18.5,32,16,28.031,16,24    c0-8.836,7.164-16,16-16s16,7.164,16,16C48,28.031,45.945,32,44,34.789z\"/><circle fill=\"#394240\" cx=\"32\" cy=\"24\" r=\"8\"/></g></g></svg>",
+    "eael_custom_cursor_svg_code_pointer": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" version=\"1.0\" id=\"Layer_1\" width=\"100\" height=\"100\" viewBox=\"0 0 64 64\" enable-background=\"new 0 0 64 64\" xml:space=\"preserve\"><g><path fill=\"#F76D57\" d=\"M32,52.789l-12-18C18.5,32,16,28.031,16,24c0-8.836,7.164-16,16-16s16,7.164,16,16   c0,4.031-2.055,8-4,10.789L32,52.789z\"/><g><path fill=\"#394240\" d=\"M32,0C18.746,0,8,10.746,8,24c0,5.219,1.711,10.008,4.555,13.93c0.051,0.094,0.059,0.199,0.117,0.289    l16,24C29.414,63.332,30.664,64,32,64s2.586-0.668,3.328-1.781l16-24c0.059-0.09,0.066-0.195,0.117-0.289    C54.289,34.008,56,29.219,56,24C56,10.746,45.254,0,32,0z M44,34.789l-12,18l-12-18C18.5,32,16,28.031,16,24    c0-8.836,7.164-16,16-16s16,7.164,16,16C48,28.031,45.945,32,44,34.789z\"/><circle fill=\"#394240\" cx=\"32\" cy=\"24\" r=\"8\"/></g></g></svg>",
+    "eael_cursor_snowflake_emojis": "❄️"
+  },
+  "version": "0.4",
+  "title": "Unifi Fibre Homepage - ZH Final V1",
+  "type": "page"
+}
